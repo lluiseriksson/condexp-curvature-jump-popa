@@ -27,6 +27,10 @@ def test_zero_float_script_and_determinism():
     assert c1["cert_3_finite_theta_cayley_be"]["status"] == "CERTIFIED"
     assert c1["cert_4_unassisted_carlen_maas_negative"]["status"] == "CERTIFIED"
     assert c1["cert_5_popa_commuting_squares"]["status"] == "CERTIFIED"
+    assert c1["cert_6_reflection_sos_and_qubit_popa"]["status"] == "CERTIFIED"
     assert c1["cert_4_unassisted_carlen_maas_negative"]["strictly_below_minus_1_over_25"] is True
     assert c1["cert_5_popa_commuting_squares"]["A4_exact_saturation_ratio"] == "5/12"
+    assert c1["cert_5_popa_commuting_squares"]["M2xI2_I2xM2_exact_cb_saturation_ratio"] == "3/8"
     assert c1["cert_5_popa_commuting_squares"]["WalshHadamard_d4_exact_saturation_ratio"] == "3/8"
+    assert c1["cert_6_reflection_sos_and_qubit_popa"]["S3_exact_spectral_gap"] == "1/4"
+    assert c1["cert_6_reflection_sos_and_qubit_popa"]["A4_noncomm_C3_exact_gap"] == "1/3"

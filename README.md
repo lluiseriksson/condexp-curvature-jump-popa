@@ -20,7 +20,7 @@
 ## Repository Contents & Reproducibility
 
 - `lean/CondExpCurvatureJump.lean` — Standalone `Init`-only Lean 4.36.0 formalization (`lean -DwarningAsError=true`, `0 sorry`, `0 warnings`).
-- `verify/verify_zero_float.py` — AST-audited zero-float exact rational certifier (`ZERO_FLOAT_AST_CLEAN`, deterministic `verify/c10_exact_certificate.json`, `master_sha256: 1669b9242a1e0e286e34a626cac173d41dae5f15a65308ef8ce94552f8612792`).
+- `verify/verify_zero_float.py` — AST-audited zero-float exact rational certifier (`ZERO_FLOAT_AST_CLEAN`, 6 exact matrix certificates `cert_1..cert_6`, deterministic `verify/c10_exact_certificate.json`, `master_sha256: 483f59cef152ab660f72d676edf4814b41910114d0a911a3a753b0198ed22f42`).
 - `tests/test_verify.py` — Automated `pytest` verification and determinism test suite.
 - `paper/paper.tex`, `paper/gen_figures.py`, `paper/ARR-2026-19FNZZM8CH9RBRVW-v1.pdf` — Manuscript sources, Type-42 vector figures, and stamped publication PDF.
 

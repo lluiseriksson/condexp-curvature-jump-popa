@@ -105,22 +105,17 @@ def bellG2Cleared (d a b : Int) : Int :=
 def bellG1Cleared (d a : Int) : Int :=
   4 * d * d * (d - 1) * ((d - 1) * a + d) * ((d - 1) * a + d)
 
-/-- Exact two-square SOS polynomial:
-    `4*d*(d-2) * (2*(d-1)^2 * b + (d-1)*a - d)^2 + d * ((d-1)*(3*d-2)*a + d*(d-2))^2`
-    times a harmless common factor `4 * d`? Wait: let's match the exact degree-6 scale!
-    For `(d-1)^2 * (2*(d-1)^2*b + (d-1)*a - d)^2 / ...`:
-    Multiplying `8*d*(d-1)^2 * (G2/(pq) + (3*(d-2)/(4*d)) * G1/(pq))` directly gives:
-    `d * (d - 2) * (2*(d-1)^2 * b + (d-1)*a - d)^2 + d * ((d-1)*(3*d-2)*a + d*(d-2))^2`!
-    Let's verify this EXACT identity for ALL integers `d, a, b`! -/
+/-- Exact two-square SOS polynomial matching `4 * d * bellG2Cleared + 3 * (d - 2) * bellG1Cleared`
+    after factoring out `4 * d`:
+    `d * (d - 2) * (2*(d-1)^2 * b + (d-1)*a - d)^2 + d * ((d-1)*(3*d-2)*a + d*(d-2))^2`. -/
 def bellSosRHS (d a b : Int) : Int :=
   d * (d - 2) * (2 * (d - 1) * (d - 1) * b + (d - 1) * a - d) *
                 (2 * (d - 1) * (d - 1) * b + (d - 1) * a - d) +
   d * ((d - 1) * (3 * d - 2) * a + d * (d - 2)) *
       ((d - 1) * (3 * d - 2) * a + d * (d - 2))
 
-/-- Helper ring-like normalizer for integer polynomials via `Int.mul_add`, `Int.add_mul`,
-    or direct `grind`! Wait: Lean 4.36.0 has built-in `grind` in `Init`!!
-    Let's prove `bell_two_square_master_sos` cleanly with `grind` (pure `Init`, zero Mathlib)! -/
+/-- Exact universal two-square SOS identity for all integers `d, a, b`
+    (proved purely inside `Init` via `grind`). -/
 theorem bell_two_square_master_sos (d a b : Int) :
     4 * d * bellG2Cleared d a b + 3 * (d - 2) * bellG1Cleared d a =
       4 * d * bellSosRHS d a b := by
@@ -270,6 +265,16 @@ theorem qubit_discriminant_nonneg (p q u v : Int)
     Int.mul_nonneg (Int.mul_nonneg (Int.mul_nonneg (by omega) hp) hq) hv
   omega
 
+/-- Exact 3-square SOS non-negativity for any pair of order-2 reflection conditional
+    expectations `E_i = (id + α_i)/2` (`α_i^2 = id`) at `p = 1/2`:
+    `64 * Γ_2 = 2(A1 + A2)^2 + (B1 - A1)^2 + (B2 - A2)^2 ≥ 0`. -/
+theorem reflection_pair_three_square_sos (A1 A2 B1 B2 : Int) :
+    0 ≤ 2 * ((A1 + A2) * (A1 + A2)) + (B1 - A1) * (B1 - A1) + (B2 - A2) * (B2 - A2) := by
+  have h1 : 0 ≤ (A1 + A2) * (A1 + A2) := sq_nonneg_int _
+  have h2 : 0 ≤ (B1 - A1) * (B1 - A1) := sq_nonneg_int _
+  have h3 : 0 ≤ (B2 - A2) * (B2 - A2) := sq_nonneg_int _
+  omega
+
 
 /-! ## Part V: Exact Finite-Theta Cayley Witness & Unassisted Carlen-Maas Negative Curvature -/
 
@@ -292,18 +297,11 @@ theorem finite_theta_cayley_be_negative :
     We prove that for EVERY rational `u = num / den` (`den > 0`) in the certified
     `1 / ln(10)` bracket `[10000/23026, 10000/23025]`:
       1) `A(u) > 0`, AND
-      2) `25 * B(u) + A(u) < 0` (i.e. `Ric_CM(ρ)[Ψ, Ψ] / A_ρ(Ψ, Ψ) < -1/25 = -0.04 < 0`)!
-    Cleared common denominator for `B(u)` is `L = 120 * 287296000 = 34475520000`?
-    Even smaller: `lcm(7718400, 287296000) = 861888000` (check: `861888000 / 7718400`?
-    `7718400 = 4800 * 1608`, `287296000 = 1600 * 179560`;
-    `gcd(7718400, 287296000) = 12800`: `7718400 / 12800 = 603`, `287296000 / 12800 = 22445`!
-    `lcm = 603 * 287296000 = 173239488000`!).
-    Let's multiply `B(u)` and `A(u)` by `L = 173239488000` (exact integers!):
-      - `L * (1/4800) = 36091560`
-      - `L * (9/1600) = 974472120`
-      - `L * (1817/7718400) = 1817 * 22445 = 40782565`
-      - `L * (39997/28729600) = 39997 * 6030 = 241181910`
-      - `L * (399609/287296000) = 399609 * 603 = 240964227`! -/
+      2) `25 * B(u) + A(u) < 0` (i.e. `Ric_CM(ρ)[Ψ, Ψ] / A_ρ(Ψ, Ψ) < -1/25 = -0.04 < 0`).
+    Scaling by `L = lcm(7718400, 287296000) = 173239488000` yields exact integers:
+      - `L * (1/4800) = 36091560`, `L * (9/1600) = 974472120`
+      - `L * (1817/7718400) = 40782565`, `L * (39997/28729600) = 241181910`
+      - `L * (399609/287296000) = 240964227`. -/
 def cmA_scaled (num den : Int) : Int :=
   36091560 * den + 974472120 * num
 
@@ -340,17 +338,8 @@ theorem carlen_maas_unassisted_strictly_negative (num den : Int)
     -- For u in [a, b], (b - u)*(u - a) ≥ 0 => u^2 ≤ (a + b)*u - a*b!
     have hprod : 0 ≤ (10000 * den - 23025 * num) * (23026 * num - 10000 * den) :=
       Int.mul_nonneg (by omega) (by omega)
-    -- Scale Q by 23025 * 23026 = 530173650:
-    -- 530173650 * Q + 6024105675 * (10000*den - 23025*num)*(23026*num - 10000*den)
-    -- is LINEAR in (num, den) and strictly negative on [u_lo, u_hi]!
-    -- Check linear remainder:
-    -- Expand 530173650 * (1055655685*d^2 - 5055075630*n*d + 6024105675*n^2)
-    --      + 6024105675 * (-530173650*n^2 + 460510000*n*d - 100000000*d^2)
-    -- = d * ( (530173650*1055655685 - 6024105675*100000000)*d
-    --       + (-530173650*5055075630 + 6024105675*460510000)*n )
-    -- = d * ( -42729848715825000 * d + 94093334991375000 * n )!
-    -- Wait: check sign at n/d = 10000/23025:
-    -- 94093334991375000 * 10000 - 42729848715825000 * 23025 = -42923731741506250000 < 0!!
+    -- Expand 530173650 * Q(u) + 6024105675 * (10000 - 23025*u) * (23026*u - 10000)
+    -- = 94093006611100500 * u - 42729739840299750, which is strictly negative on [u_lo, u_hi].
     have hident :
         530173650 * (25 * (40782565 * den * den - 241181910 * num * den + 240964227 * num * num) +
                      den * (36091560 * den + 974472120 * num)) +

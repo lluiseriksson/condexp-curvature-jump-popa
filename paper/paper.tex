@@ -55,72 +55,77 @@
 \maketitle
 
 \begin{abstract}
-Every individual tracial conditional expectation generator $\Lgen_{\Nalg} = \E_{\Nalg} - \id$ on a finite-dimensional $C^*$-algebra satisfies a universal strictly positive complete Bakry--\'Emery curvature bound $\kappa_{\BE}^{\cb}(\Lgen_{\Nalg}) = \frac{1}{2} + \frac{1}{1+R_{\max}^{\cb}(\Nalg)} > \frac{1}{2}$ as well as positive Carlen--Maas entropic Ricci curvature $\kappa_{\CM}(\Lgen_{\Nalg}) \ge \frac{1}{2}$. A natural structural question is whether the cone of positively curved conditional-expectation generators is convex. We resolve this question completely and uncover a sharp algebraic dichotomy governed by the Popa commuting-square condition and Hilbert-space dimension.
+Every individual tracial conditional expectation generator $\Lgen_{\Nalg} = \E_{\Nalg} - \id$ on a tracial von Neumann algebra $(\Malg,\tau)$ satisfies strictly positive complete Bakry--\'Emery curvature $\kappa_{\BE}^{\cb}(\Lgen_{\Nalg}) \ge \frac{1}{2}$ (with sharp finite-dimensional value $\frac{1}{2} + \frac{1}{1+R_{\max}^{\cb}(\Nalg)}$) and Carlen--Maas entropic Ricci curvature $\kappa_{\CM}(\Lgen_{\Nalg}) \ge \frac{1}{2}$. A natural structural question is whether the cone of positively curved conditional-expectation generators is convex. We resolve this question and uncover a sharp algebraic dichotomy governed by the Popa commuting-square condition and the variance-contrast threshold $R_{\max}(\Nalg \subset \Malg) > 1$.
 
-First, for \emph{any} Popa commuting square of tracial conditional expectations $\E_1\E_2 = \E_2\E_1 = \E_0$ on an arbitrary (possibly infinite-dimensional) tracial von Neumann algebra $(\Malg,\tau)$, we prove the exact operator cross-curvature identity $\Ccal_{12}(X,X) = \frac{1}{2}(\E_0+\E_1+\E_2+\id)(X_\perp^* X_\perp) \ge 0$ for $X_\perp = (\id-\E_1)(\id-\E_2)(X)$. Consequently, every convex mixture $\Lgen_p = p(\E_1-\id) + (1-p)(\E_2-\id)$ preserves strict complete positivity:
+First, for \emph{any} Popa commuting square of tracial conditional expectations $\E_1\E_2 = \E_2\E_1 = \E_0$ on an arbitrary (possibly infinite-dimensional) tracial von Neumann algebra $(\Malg,\tau)$, we prove the exact operator cross-curvature identity $\Ccal_{12}(X) = \frac{1}{2}(\tilde{\E}_0+\tilde{\E}_1+\tilde{\E}_2+\id)(X_\perp^* X_\perp) \ge 0$ for $X_\perp = (\id-\tilde{\E}_1)(\id-\tilde{\E}_2)(X)$. Consequently, every convex mixture $\Lgen_p = p(\E_1-\id) + (1-p)(\E_2-\id)$ preserves strict complete positivity:
 \[
-  \kappa_{\BE}^{\cb}(\Lgen_p) \;\ge\; \min\!\big(p\,\kappa_{\BE}^{\cb}(\E_1-\id),\; (1-p)\,\kappa_{\BE}^{\cb}(\E_2-\id)\big) \;>\; 0,
+  \kappa_{\BE}^{\cb}(\Lgen_p) \;\ge\; \min\!\big(p\,\kappa_{\BE}^{\cb}(\E_1-\id),\; (1-p)\,\kappa_{\BE}^{\cb}(\E_2-\id)\big) \;\ge\; \frac{1}{2}\min(p,1-p) \;>\; 0,
 \]
-with exact saturation for mutually unbiased Cartan bases ($\min(p,1-p)(\frac{1}{2}+\frac{1}{d})$), commuting tensor factors $M_n\otimes I_m$ and $I_n\otimes M_m$, and the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\frac{5}{12}$ at $p=\frac{1}{2}$), providing a direct operator-algebraic counterpart to reflection-positive orthogonal block decoupling in $4$D $D_4$ lattice Yang--Mills renormalization.
+with exact saturation for mutually unbiased Cartan bases ($\min(p,1-p)(\frac{1}{2}+\frac{1}{d})$), commuting tensor factors $M_n\otimes I_m$ and $I_n\otimes M_m$, and the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\frac{5}{12}$ at $p=\frac{1}{2}$), providing an operator-algebraic counterpart to reflection-positive orthogonal block decoupling in $4$D $D_4$ lattice Yang--Mills renormalization.
 
-Second, whenever commutativity fails, positive curvature collapses discontinuously in every dimension $d \ge 3$. For any smooth unitary twist $\E_\theta = \Ad_{e^{i\theta H}}\circ \E_0 \circ \Ad_{e^{-i\theta H}}$ and any mixing weight $p \in (0,1)$, our exact slow-mode master identity proves a \emph{weight-independent} shift of exactly $-1$ at $\theta = 0^+$:
+Second, when commutativity fails for small unitary twists $\E_\theta = \Ad_{e^{i\theta H}}\circ \E_0 \circ \Ad_{e^{-i\theta H}}$ and any mixing weight $p \in (0,1)$, our exact slow-mode master identity proves a \emph{weight-independent} $-1$ shift of the slow-mode curvature quotient at $\theta = 0^+$:
 \[
   \lim_{\theta\to 0^+} \frac{\Tr(\rho\,\G_2^{\Lgen_{p,\theta}}(X_\theta))}{\Tr(\rho\,\G_1^{\Lgen_{p,\theta}}(X_\theta))}
   \;=\; \frac{1}{2}\frac{1-R(\rho,Y)}{1+R(\rho,Y)}
   \;=\; \left(\frac{1}{2}+\frac{1}{1+R(\rho,Y)}\right) - 1.
 \]
-For Cartan pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$, this yields a sharp dimensional dichotomy: universal positivity persists in $d=2$ ($\kappa_{\BE}(\Lgen_{p,\theta}) \ge \lambda_1(\Lgen_{p,\theta}) > 0$), whereas every $d \ge 3$ suffers a discontinuous jump from $+\frac{1}{2}+\frac{1}{d}$ to at most $-\frac{d-2}{2d} < 0$.
+This separates $R_{\max} = 1$ from $R_{\max} > 1$: any pair of order-$2$ reflection conditional expectations $\E_i = \frac{1}{2}(\id+\alpha_i)$ (including $M_{d-1}(\mathbb{C})\oplus\mathbb{C} \subset M_d(\mathbb{C})$ and $S_3$ reflections, as well as $d=2$ Cartan pinchings) has $R \equiv 1$ and satisfies global complete non-negativity $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) \ge 0$ via an exact three-square operator SOS identity (with $\kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) = \lambda_1(p,\theta) > 0$ for all $d=2$ Cartan pairs). By contrast, for every Cartan pinching $\mathbb{C}^d \subset M_d(\mathbb{C})$ with $d \ge 3$ (where $R_{\max} = d-1 > 1$), small twists jump discontinuously below zero: $\limsup_{\theta\to 0^+}\kappa_{\BE}^{\sa}(\Lgen_{p,\theta}) \le -\frac{d-2}{2d} < 0$.
 
-Third, exploiting the $O(1)$ kernel $\kerop(\G_1^{(0)}(\cdot)|\Omega_d\rangle)$ on a maximally entangled ancilla $|\Omega_d\rangle \in \mathbb{C}^d \otimes \mathbb{C}^d$ via an explicit three-parameter $S_d$-symmetric witness and a universal two-square sum-of-squares identity valid for all $d \ge 2$ and $p \in (0,1)$, we prove an exact \emph{$\frac{3}{2}$-ancilla amplification law}:
+Third, exploiting the $O(1)$ kernel $\kerop(\G_1^{(0)}(\cdot)|\Omega_d\rangle)$ on a maximally entangled ancilla $|\Omega_d\rangle \in \mathbb{C}^d \otimes \mathbb{C}^d$ via an explicit $S_d$-symmetric witness and a universal two-square sum-of-squares identity proved for all $d \ge 2$ and $p \in (0,1)$, we establish an exact \emph{$\frac{3}{2}$-ancilla amplification law}:
 \[
-  \lim_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right).
+  \limsup_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right).
 \]
-In particular, complete Bakry--\'Emery curvature hits $-\frac{1}{2}$ at $d=6$ and strictly breaks below the unassisted $-\frac{1}{2}$ floor for all $d \ge 7$ (reaching $-\frac{15}{28}$ at $d=7$ and approaching $-\frac{3}{4}$ as $d\to\infty$).
+In particular, complete Bakry--\'Emery curvature reaches $-\frac{1}{2}$ at $d=6$ and strictly breaks below the unassisted $-\frac{1}{2}$ floor for all $d \ge 7$ ($-\frac{15}{28}$ at $d=7$, tending to $-\frac{3}{4}$ as $d\to\infty$).
 
-Fourth, using an explicit Cayley-rational orthogonal rotation $U_{1/20} \in SO(3,\mathbb{Q})$ and an exact Daleckii--Krein Fr\'echet derivative polynomial in $1/\ln 10$, we certify with zero floating-point arithmetic that even \emph{unassisted} Carlen--Maas geodesic entropic Ricci curvature flips strictly negative ($\kappa_{\CM}(\Lgen_{1/2,U_{1/20}}) < -\frac{1}{25} < 0$) in $d=3$, despite strictly positive spectral gap and complete modified log-Sobolev constant. All universal identities and rational witnesses are machine-verified in standalone \texttt{Init}-only Lean~4.36.0 (\texttt{0 sorry}, \texttt{0 warnings}) and an AST-audited zero-float Python certifier.
+Fourth, using an explicit Cayley-rational orthogonal rotation $U_{1/20} \in SO(3,\mathbb{Q})$ and an exact Daleckii--Krein Fr\'echet derivative polynomial in $1/\ln 10$, we certify with zero floating-point arithmetic that even \emph{unassisted} Carlen--Maas geodesic entropic Ricci curvature flips strictly negative ($\kappa_{\CM}(\Lgen_{1/2,U_{1/20}}) < -\frac{1}{25} < 0$) in $d=3$, despite strictly positive spectral gap and complete modified log-Sobolev constant. All cleared-denominator polynomial/SOS/interval identities are machine-verified over $\mathbb{Z}$ in standalone \texttt{Init}-only Lean~4.36.0 (\texttt{0 sorry}, \texttt{0 warnings}), and all finite-dimensional matrix certificates are audited in an AST-pure zero-float Python suite.
 \end{abstract}
 
 \section{Introduction}
 
-Noncommutative Bakry--\'Emery curvature $\G_2 \ge \kappa \G_1$ and Carlen--Maas geodesic entropic Ricci curvature $\Ric_{\CM}(\Lgen) \ge \kappa$ govern gradient estimates, Talagrand transport inequalities, and complete modified logarithmic Sobolev inequalities ($\CMLSI$) for quantum Markov semigroups (QMS)~\cite{CarlenMaas2017,CarlenMaas2020,Wirth2022,WirthZhang2023,BrannanGaoJunge2022}. In finite-dimensional tracial $C^*$-algebras $(\Malg,\tau)$, recent work~\cite{ErikssonC09} established a striking universality law for \emph{single} conditional expectations $\Lgen_{\Nalg} = \E_{\Nalg} - \id$ onto any unital $*$-subalgebra $\Nalg \subset \Malg$: every such generator has strictly positive complete Bakry--\'Emery curvature
+Noncommutative Bakry--\'Emery curvature $\G_2 \ge \kappa \G_1$ and Carlen--Maas geodesic entropic Ricci curvature $\Ric_{\CM}(\Lgen) \ge \kappa$ govern gradient estimates, Talagrand transport inequalities, and complete modified logarithmic Sobolev inequalities ($\CMLSI$) for quantum Markov semigroups (QMS)~\cite{CarlenMaas2017,CarlenMaas2020,Wirth2022,WirthZhang2023,BrannanGaoJunge2022}. For any \emph{single} $\tau$-preserving conditional expectation generator $\Lgen_{\Nalg} = \E_{\Nalg} - \id$ onto a unital $*$-subalgebra $\Nalg$ of a tracial von Neumann algebra $(\Malg,\tau)$, every $X = \E_{\Nalg}(X) + Y$ ($Y \in \kerop(\E_{\Nalg})$) satisfies
+\[
+  \G_1^{(0)}(X) = \frac{1}{2}\big(\E_{\Nalg}(Y^*Y) + Y^*Y\big), \qquad
+  \G_2^{(0)}(X) = \frac{3}{4}\E_{\Nalg}(Y^*Y) + \frac{1}{4}Y^*Y,
+\]
+whence $\G_2^{(0)}(X) - \frac{1}{2}\G_1^{(0)}(X) = \frac{1}{2}\E_{\Nalg}(Y^*Y) \ge 0$ holds unconditionally in operator order (and after tensoring with any matrix algebra $M_k(\mathbb{C})$), proving $\kappa_{\BE}^{\cb}(\E_{\Nalg}-\id) \ge \frac{1}{2}$ in complete generality. In finite dimensions, refining this inequality via the sharp variance-contrast ratio $R_{\max}^{\cb}(\Nalg \subset \Malg)$ gives~\cite{ErikssonC09}
 \begin{equation}\label{eq:single-univ}
   \kappa_{\BE}^{\cb}(\E_{\Nalg} - \id) \;=\; \frac{1}{2} + \frac{1}{1 + R_{\max}^{\cb}(\Nalg \subset \Malg)} \;>\; \frac{1}{2},
 \end{equation}
-with $\kappa_{\BE}^{\cb}(\E_{\diag} - \id) = \frac{1}{2} + \frac{1}{d}$ for Cartan diagonal pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$ and $\kappa_{\BE}^{\cb}(\E_{M_n\otimes I_m}-\id) = \frac{1}{2} + \frac{1}{m^2}$ for matrix factors, alongside Carlen--Maas entropic Ricci curvature $\kappa_{\CM}(\E_{\Nalg}-\id) \ge \frac{1}{2}$.
+yielding $\frac{1}{2}+\frac{1}{d}$ for Cartan diagonal pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$ and $\frac{1}{2}+\frac{1}{m^2}$ for factors $M_n\otimes I_m \subset M_{nm}(\mathbb{C})$, alongside Carlen--Maas entropic Ricci curvature $\kappa_{\CM}(\E_{\Nalg}-\id) \ge \frac{1}{2}$.
 
-In classical Riemannian geometry and commutative Bakry--\'Emery theory, the $\G_2$-criterion behaves additively across independent product coordinates, and mixtures of commuting conditional expectations arise ubiquitously in Gibbs samplers, Glauber dynamics, and multi-scale renormalization blocking. In quantum information and lattice gauge theory, however, natural local projections---such as mutually rotated measurement bases, overlapping stabilizer checks, or non-Abelian subgroup gauge averages---need not commute. This raises a fundamental structural question:
+While products and commuting conditional expectations arise throughout classical Gibbs samplers and multi-scale renormalization blocking, natural quantum projections---rotated measurement bases, overlapping stabilizer checks, or non-Abelian subgroup gauge averages---frequently fail to commute. This raises a fundamental question:
 \begin{quote}
-\emph{Is the set of positively curved tracial conditional-expectation generators closed under convex combinations $\Lgen_p = p(\E_1-\id) + (1-p)(\E_2-\id)$? If not, what algebraic condition protects positivity, how far negative can curvature jump, and how does ancilla entanglement amplify the instability?}
+\emph{Is the set of positively curved tracial conditional-expectation generators closed under convex combinations $\Lgen_p = p(\E_1-\id) + (1-p)(\E_2-\id)$? What algebraic structure protects positivity, when can curvature jump discontinuously negative, and how does ancilla entanglement amplify the jump?}
 \end{quote}
 
-We provide a complete, exact answer in five interlocking theorems:
+We answer these questions in five self-contained results:
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Popa Commuting-Square Protection (Theorem~\ref{thm:popa}):} If $\E_1\E_2 = \E_2\E_1 = \E_0$ forms a Popa commuting square~\cite{Popa1983} on \emph{any} tracial von Neumann algebra $(\Malg,\tau)$, then the Bakry--\'Emery cross-curvature operator simplifies identically to a manifestly positive sum of four conditional expectations:
+  \item \textbf{Popa Commuting-Square Protection (Theorem~\ref{thm:popa}):} If $\E_1\E_2 = \E_2\E_1 = \E_0$ forms a Popa commuting square~\cite{Popa1983} on \emph{any} (possibly infinite-dimensional) tracial von Neumann algebra $(\Malg,\tau)$, the Bakry--\'Emery cross-curvature operator simplifies identically to a positive sum of four conditional expectations:
   \[
-    \Ccal_{12}(X,X) = \frac{1}{2}\big(\E_0(X_\perp^* X_\perp) + \E_1(X_\perp^* X_\perp) + \E_2(X_\perp^* X_\perp) + X_\perp^* X_\perp\big) \ge 0.
+    \Ccal_{12}(X) = \frac{1}{2}\big(\tilde{\E}_0(X_\perp^* X_\perp) + \tilde{\E}_1(X_\perp^* X_\perp) + \tilde{\E}_2(X_\perp^* X_\perp) + X_\perp^* X_\perp\big) \ge 0.
   \]
-  Hence $\kappa_{\BE}^{\cb}(\Lgen_p) \ge \min(p\,\kappa_1, (1-p)\,\kappa_2) > 0$, with exact attainment for mutually unbiased Cartan bases, commuting tensor factors, and the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\kappa_{\BE}^{\cb} = \frac{5}{12}$ at $p=\frac{1}{2}$).
-  \item \textbf{Universal $-1$ Curvature-Jump Law \& Dimensional Dichotomy (Theorem~\ref{thm:minus-one}):} For any smooth unitary twist $\E_\theta = \Ad_{e^{i\theta H}}\circ \E_0 \circ \Ad_{e^{-i\theta H}}$ breaking commutativity and any $p \in (0,1)$, the unique slow-mode lift $X_\theta = X_0 + (1-p)\theta Y$ of $X_0 \in \Nalg$ shifts the curvature ratio at $\theta = 0^+$ by an exact universal quantum of $-1$, independent of $p$:
+  Hence $\kappa_{\BE}^{\cb}(\Lgen_p) \ge \min(p\,\kappa_1, (1-p)\,\kappa_2) \ge \frac{1}{2}\min(p,1-p) > 0$, with exact attainment for mutually unbiased Cartan bases, commuting tensor factors, and the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\kappa_{\BE}^{\cb} = \frac{5}{12}$ at $p=\frac{1}{2}$).
+  \item \textbf{Universal $-1$ Slow-Mode Shift and $R_{\max}=1$ vs.\ $R_{\max}>1$ Dichotomy (Theorems~\ref{thm:minus-one}--\ref{thm:qubit} and Proposition~\ref{prop:reflection-sos}):} For any smooth unitary twist $\E_\theta = \Ad_{e^{i\theta H}}\circ \E_0 \circ \Ad_{e^{-i\theta H}}$ and any $p \in (0,1)$, the slow-mode lift $X_\theta = X_0 + (1-p)\theta Y$ shifts the curvature quotient at $\theta = 0^+$ by an exact weight-independent $-1$:
   \[
     \frac{1}{2} + \frac{1}{1+R(\rho,Y)} \;\xrightarrow{\;\theta\to 0^+\;}\; -\frac{1}{2} + \frac{1}{1+R(\rho,Y)}.
   \]
-  For Cartan pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$, $d=2$ stays strictly positive for all $\theta \in (0,\pi/2)$ and $p \in (0,1)$ (Theorem~\ref{thm:qubit}), whereas every $d \ge 3$ suffers a discontinuous jump to $-\frac{d-2}{2d} < 0$.
-  \item \textbf{Exact $\frac{3}{2}$-Ancilla Amplification \& Breaking the $-\frac{1}{2}$ Floor (Theorem~\ref{thm:three-halves}):} Allowing an entangled ancilla $|\Omega_d\rangle \in \mathbb{C}^d\otimes\mathbb{C}^d$ activates $O(1)$ operators inside $\kerop(\G_1^{(0)}(\cdot)|\Omega_d\rangle)$ that couple to the slow mode via Schur complementation. For $H = J_d - I_d$ and every $d \ge 2$, $p \in (0,1)$, an exact universal two-square SOS identity proves
+  Crucially, negativity requires $R_{\max}(\Nalg \subset \Malg) > 1$: any pair of order-$2$ reflection conditional expectations $\E_i = \frac{1}{2}(\id+\alpha_i)$ (such as $\Nalg = M_{d-1}(\mathbb{C})\oplus\mathbb{C} \subset M_d(\mathbb{C})$ or $S_3$ reflections, where $R \equiv 1$) obeys an exact three-square operator SOS identity guaranteeing $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) \ge 0$ globally (Proposition~\ref{prop:reflection-sos}), and every $d=2$ Cartan mixture reduces via a rotated Pauli basis to a Popa commuting square with exact complete curvature $\kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) = \lambda_1(p,\theta) > 0$ (Theorem~\ref{thm:qubit}). By contrast, for every Cartan pinching $\mathbb{C}^d \subset M_d(\mathbb{C})$ with $d \ge 3$ ($R_{\max} = d-1 > 1$), small twists exhibit a discontinuous negative jump $\limsup_{\theta\to 0^+}\kappa_{\BE}^{\sa}(\Lgen_{p,\theta}) \le -\frac{d-2}{2d} < 0$. (Finite-angle non-commuting pairs in $d \ge 3$ can still remain positive, as seen for $A_4: C_3^a + C_3^b$ in Section~\ref{sec:gauge}.)
+  \item \textbf{Exact $\frac{3}{2}$-Ancilla Amplification \& Breaking the $-\frac{1}{2}$ Floor (Theorem~\ref{thm:three-halves}):} On a maximally entangled ancilla $|\Omega_d\rangle \in \mathbb{C}^d\otimes\mathbb{C}^d$, $O(1)$ operators inside $\kerop(\G_1^{(0)}(\cdot)|\Omega_d\rangle)$ couple to the slow mode via Schur complementation. For $H = J_d - I_d$ and every $d \ge 2$, $p \in (0,1)$, an explicit $S_{\{0,1\}}$-equivariant contraction and a universal two-square SOS identity prove
   \[
-    \lim_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right).
+    \limsup_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right),
   \]
-  This matches $-\frac{1}{4}$ ($d=3$), $-\frac{3}{8}$ ($d=4$, also matched by non-Abelian $M_2\otimes I_2$ and $M_3\otimes I_2$ twists), $-\frac{9}{20}$ ($d=5$), hits $-\frac{1}{2}$ at $d=6$, and strictly breaks below the unassisted $-\frac{1}{2}$ floor for every $d \ge 7$ ($-\frac{15}{28}$ at $d=7$, tending to $-\frac{3}{4}$).
-  \item \textbf{Failure of Convexity for Unassisted Carlen--Maas Entropic Ricci Curvature (Theorem~\ref{thm:cm-neg}):} Using an explicit rational Cayley rotation $U_{1/20} \in SO(3,\mathbb{Q})$, a rank-1-plus-isotropic state $\rho = \frac{3}{4}|v\rangle\langle v| + \frac{1}{12}I_3$ (eigenvalue ratio $10$), and an exact Daleckii--Krein Fr\'echet derivative polynomial in $1/\ln 10$, we prove rigorously with zero floating-point arithmetic that $\kappa_{\CM}(\Lgen_{1/2, U_{1/20}}) < -\frac{1}{25} < 0$ already without ancillas in $d=3$. Combined with one-qubit ancilla collapse~\cite{ErikssonAncilla2026}, $\kappa_{\CM}(\Lgen_{p,\theta}\otimes \id_{M_2}) \le -\frac{d-2}{2d} < 0$ holds for every $d \ge 3$, contrasting sharply with the strictly positive spectral gap $\lambda_1(\Lgen_{p,\theta}) > 0$ and $\alpha_{\CMLSI}(\Lgen_{p,\theta}) > 0$~\cite{GaoJungeLaRacuente2020,BrannanGaoJunge2022}.
-  \item \textbf{Non-Abelian Gauge Subgroups \& $4$D $D_4$ Yang--Mills Blocking Synergy (Section~\ref{sec:gauge}):} Comparing the Popa commuting square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\kappa_{\BE}^{\cb} = \frac{5}{12}$) against non-commuting reflections in $S_3$ ($\kappa_{\BE}=0$, $\lambda_1=\frac{1}{4}$) and non-commuting $C_3$ axes in $A_4$ ($\kappa_{\BE}^{\cb} \approx 0.1096$) reveals why reflection-positive $Q_{\mathrm{OS}}$ Schur--Woodbury decoupling and $W(F_4)$ optical super-decoupling~\cite{ErikssonYM210,ErikssonYM212} avoid non-commuting negative curvature interference in multi-scale lattice Yang--Mills RG.
+  which hits $-\frac{1}{2}$ at $d=6$ and strictly breaks below the unassisted $-\frac{1}{2}$ floor for all $d \ge 7$ ($-\frac{15}{28}$ at $d=7$, approaching $-\frac{3}{4}$ as $d\to\infty$).
+  \item \textbf{Certified Unassisted Carlen--Maas Negativity \& Self-Contained One-Qubit Collapse (Theorem~\ref{thm:cm-neg}):} Using an explicit rational Cayley rotation $U_{1/20} \in SO(3,\mathbb{Q})$, a rank-$1$-plus-isotropic state $\rho = \frac{3}{4}|v\rangle\langle v| + \frac{1}{12}I_3$ (eigenvalue ratio $10$), and exact Daleckii--Krein Fr\'echet differentiation in $1/\ln 10$, we prove with zero floating-point arithmetic that $\kappa_{\CM}(\Lgen_{1/2, U_{1/20}}) < -\frac{1}{25} < 0$ already without ancillas in $d=3$. We also give a self-contained proof of $\kappa_{\CM}(\Lgen\otimes\id_{M_2}) \le \kappa_{\BE}^{\sa}(\Lgen)$, showing that generating Cartan twists satisfy $\limsup_{\theta\to 0^+}\kappa_{\CM}(\Lgen_{p,\theta}\otimes\id_{M_2}) \le -\frac{d-2}{2d} < 0$ for all $d \ge 3$ despite strictly positive spectral gap $\lambda_1 > 0$ and $\alpha_{\CMLSI} > 0$~\cite{GaoJungeLaRacuente2020,BrannanGaoJunge2022}.
+  \item \textbf{Non-Abelian Gauge Subgroups \& $4$D $D_4$ Yang--Mills Blocking Synergy (Section~\ref{sec:gauge}):} Contrasting the Popa commuting square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ ($\kappa_{\BE}^{\cb} = \frac{5}{12}$) against $S_3$ order-$2$ reflections ($\kappa_{\BE}^{\sa} = 0$, $\lambda_1 = \frac{1}{4}$, saturating Proposition~\ref{prop:reflection-sos}) and non-commuting $A_4$ order-$3$ axes ($\lambda_1 = \frac{1}{3}$, $\kappa_{\BE}^{\cb} \approx 0.1096$) illuminates why orthogonal reflection-positive $Q_{\mathrm{OS}}$ blocking and $W(F_4)$ optical super-decoupling~\cite{ErikssonYM210,ErikssonYM212} avoid negative cross-curvature interference.
 \end{enumerate}
 
-Compared with sub-Riemannian curvature collapse to $-\infty$ for differential Lindblad commutators $-[H_1,[H_1,\cdot]]-[H_2,[H_2,\cdot]]$ in $d \ge 4$~\cite{ErikssonC06}, every finite mixture of tracial conditional expectations is a finite symmetric unitary QMS and therefore remains \emph{pointwise finite} ($\kappa_{\BE}^{\sa} > -\infty$) in every dimension. Nevertheless, non-commutativity breaks positivity immediately at $d=3$ with an $O(1)$ discontinuous jump at $\theta=0^+$ that is universally amplified by $\frac{3}{2}$ under maximal entanglement.
+Unlike sub-Riemannian curvature collapse to $-\infty$ for differential Lindblad commutators $-[H_1,[H_1,\cdot]]-[H_2,[H_2,\cdot]]$ in $d \ge 4$~\cite{ErikssonC06}, every finite mixture of tracial conditional expectations is a finite symmetric unitary QMS and remains pointwise finite ($\kappa_{\BE}^{\sa} > -\infty$). Yet non-commutativity breaks positivity already in $d=3$ whenever $R_{\max} > 1$, with an $O(1)$ jump at $\theta=0^+$ amplified by $\frac{3}{2}$ under maximal entanglement.
 
 \section{Preliminaries and Operator-Algebraic Setup}
 
-Let $(\Malg,\tau)$ be a tracial von Neumann algebra (for our explicit matrix witnesses, $\Malg = M_d(\mathbb{C})$ with normalized trace $\tau(X) = \frac{1}{d}\Tr(X)$). A $\tau$-preserving conditional expectation $\E:\Malg\to\Nalg$ onto a unital $*$-subalgebra $\Nalg \subset \Malg$ is a unital completely positive (UCP) idempotent ($\E^2=\E$) satisfying the $\Nalg$-bimodule property $\E(A X B) = A \E(X) B$ for all $A,B \in \Nalg$, $X \in \Malg$, and self-adjointness $\tau(X^*\E(Y)) = \tau(\E(X)^* Y)$.
+Let $(\Malg,\tau)$ be a tracial von Neumann algebra (for our matrix witnesses, $\Malg = M_d(\mathbb{C})$ with normalized trace $\tau(X) = \frac{1}{d}\Tr(X)$). A $\tau$-preserving conditional expectation $\E:\Malg\to\Nalg$ onto a unital von Neumann subalgebra $\Nalg \subset \Malg$ is a normal UCP idempotent ($\E^2=\E$) satisfying the $\Nalg$-bimodule property $\E(A X B) = A \E(X) B$ for all $A,B \in \Nalg$, $X \in \Malg$, and $\tau(X^*\E(Y)) = \tau(\E(X)^* Y)$.
 
-For any $\tau$-symmetric GKSL generator $\Lgen:\Malg\to\Malg$ ($\Lgen(I)=0$, $\tau\circ\Lgen=0$, $\Lgen(X^*)=\Lgen(X)^*$), the \emph{carr\'e du champ} $\G_1^{\Lgen}$ and \emph{iterated carr\'e du champ} $\G_2^{\Lgen}$ are the sesquilinear maps
+For any bounded $\tau$-symmetric GKSL generator $\Lgen:\Malg\to\Malg$ ($\Lgen(I)=0$, $\tau\circ\Lgen=0$, $\Lgen(X^*)=\Lgen(X)^*$), the \emph{carr\'e du champ} $\G_1^{\Lgen}$ and \emph{iterated carr\'e du champ} $\G_2^{\Lgen}$ are the sesquilinear maps
 \begin{align}
   \G_1^{\Lgen}(X,Y) &\coloneqq \frac{1}{2}\big(\Lgen(X^* Y) - \Lgen(X)^* Y - X^* \Lgen(Y)\big), \label{eq:G1}\\
   \G_2^{\Lgen}(X,Y) &\coloneqq \frac{1}{2}\big(\Lgen(\G_1^{\Lgen}(X,Y)) - \G_1^{\Lgen}(\Lgen X, Y) - \G_1^{\Lgen}(X, \Lgen Y)\big). \label{eq:G2}
@@ -128,34 +133,37 @@ For any $\tau$-symmetric GKSL generator $\Lgen:\Malg\to\Malg$ ($\Lgen(I)=0$, $\t
 We abbreviate $\G_\alpha^{\Lgen}(X) \coloneqq \G_\alpha^{\Lgen}(X,X)$.
 
 \begin{definition}[Bakry--\'Emery Curvature Constants]\label{def:BE}
-A $\tau$-symmetric generator $\Lgen$ satisfies $\BE(\kappa,\infty)$ on self-adjoint observables (resp.\ general observables; resp.\ completely) if for all $X = X^* \in \Malg$ (resp.\ all $X \in \Malg$; resp.\ all $k \ge 1$ and all $X \in \Malg \otimes M_k(\mathbb{C})$),
+A bounded $\tau$-symmetric generator $\Lgen$ satisfies $\BE(\kappa,\infty)$ on self-adjoint observables (resp.\ general observables; resp.\ completely) if for all $X = X^* \in \Malg$ (resp.\ all $X \in \Malg$; resp.\ all $k \ge 1$ and all $X \in \Malg \otimes M_k(\mathbb{C})$),
 \[
   (\G_2^{\Lgen} \otimes \id_{M_k})(X,X) \;\ge\; \kappa\, (\G_1^{\Lgen} \otimes \id_{M_k})(X,X)
 \]
-in the positive semidefinite operator order. The corresponding sharp constants are denoted $\kappa_{\BE}^{\sa}(\Lgen)$, $\kappa_{\BE}^{(1)}(\Lgen)$, and $\kappa_{\BE}^{\cb}(\Lgen) = \inf_{k\ge 1}\kappa_{\BE}^{(1)}(\Lgen\otimes\id_{M_k})$.
+in the positive semidefinite operator order. The corresponding sharp constants are denoted $\kappa_{\BE}^{\sa}(\Lgen)$, $\kappa_{\BE}^{(1)}(\Lgen)$, and $\kappa_{\BE}^{\cb}(\Lgen) \coloneqq \inf_{k\ge 1}\kappa_{\BE}^{(1)}(\Lgen\otimes\id_{M_k})$.
 \end{definition}
 
-For a single conditional expectation $\Lgen_0 = \E_0 - \id$, any $X = X_{\Nalg} + Y$ with $X_{\Nalg} = \E_0(X) \in \Nalg$ and $Y = (\id-\E_0)(X) \in \kerop(\E_0)$ obeys $\G_1^{(0)}(X) = \frac{1}{2}(\E_0(Y^*Y) + Y^*Y)$ and $\G_2^{(0)}(X) = \frac{3}{4}\E_0(Y^*Y) + \frac{1}{4}Y^*Y$~\cite{ErikssonC09}. For any state $\rho$ with $\Tr(\rho\,\E_0(Y^*Y)) > 0$, defining the variance-contrast ratio
+For a single conditional expectation $\Lgen_0 = \E_0 - \id$ and any $X = X_{\Nalg} + Y$ with $X_{\Nalg} = \E_0(X) \in \Nalg$, $Y = (\id-\E_0)(X) \in \kerop(\E_0)$, direct expansion gives $\G_1^{(0)}(X) = \frac{1}{2}(\E_0(Y^*Y) + Y^*Y)$ and $\G_2^{(0)}(X) = \frac{3}{4}\E_0(Y^*Y) + \frac{1}{4}Y^*Y$. For any state $\rho$ with $\Tr(\rho\,\E_0(Y^*Y)) > 0$, defining the variance-contrast ratio
 \begin{equation}\label{eq:R-def}
   R(\rho, Y) \;\coloneqq\; \frac{\Tr(\rho\, Y^* Y)}{\Tr(\rho\, \E_0(Y^* Y))},
 \end{equation}
 yields the single-expectation quotient $\frac{\Tr(\rho\,\G_2^{(0)}(X))}{\Tr(\rho\,\G_1^{(0)}(X))} = \frac{3+R}{2(1+R)} = \frac{1}{2} + \frac{1}{1+R}$.
 
 \begin{definition}[Carlen--Maas Geodesic Entropic Ricci Curvature~\cite{CarlenMaas2017,CarlenMaas2020,Wirth2022}]\label{def:CM}
-For a tracial GNS-symmetric generator $\Lgen(X) = -\frac{1}{2}\sum_j [V_j,[V_j,X]]$ ($V_j = V_j^*$) on $M_d(\mathbb{C})$ and a full-rank density matrix $\rho = \sum_a \lambda_a |a\rangle\langle a| > 0$, let $\mathcal{M}_\rho(Y) \coloneqq \int_0^1 \rho^s Y \rho^{1-s}\,ds$, which acts in the eigenbasis of $\rho$ as the Schur multiplier $(\mathcal{M}_\rho(Y))_{ab} = \Lambda(\lambda_a,\lambda_b) Y_{ab}$ with logarithmic mean $\Lambda(x,y) = \frac{x-y}{\ln x - \ln y}$ ($\Lambda(x,x)=x$). Define the Onsager operator $\mathcal{K}_\rho(\Psi) \coloneqq \frac{1}{2}\sum_j [V_j, \mathcal{M}_\rho([V_j,\Psi])]$, metric form $\mathcal{A}_\rho(\Psi,\Psi) \coloneqq \langle \Psi, \mathcal{K}_\rho(\Psi)\rangle_{\mathrm{HS}}$, and second-variation Ricci form
+For a tracial GNS-symmetric generator $\Lgen(X) = -\frac{1}{2}\sum_j [V_j,[V_j,X]]$ ($V_j = V_j^*$) on $M_d(\mathbb{C})$ and a full-rank density matrix $\rho = \sum_a \lambda_a |a\rangle\langle a| > 0$, let $\mathcal{M}_\rho(Y) \coloneqq \int_0^1 \rho^s Y \rho^{1-s}\,ds$, acting in the eigenbasis of $\rho$ as $(\mathcal{M}_\rho(Y))_{ab} = \Lambda(\lambda_a,\lambda_b) Y_{ab}$ with logarithmic mean $\Lambda(x,y) = \frac{x-y}{\ln x - \ln y}$ ($\Lambda(x,x)=x$). Define the Onsager operator $\mathcal{K}_\rho(\Psi) \coloneqq \frac{1}{2}\sum_j [V_j, \mathcal{M}_\rho([V_j,\Psi])]$, metric form $\mathcal{A}_\rho(\Psi,\Psi) \coloneqq \langle \Psi, \mathcal{K}_\rho(\Psi)\rangle_{\mathrm{HS}}$, and second-variation Ricci form
 \begin{equation}\label{eq:CM-B}
   \mathcal{B}_\rho(\Psi,\Psi) \;\coloneqq\; -\langle \Psi, \Lgen(\mathcal{K}_\rho\Psi)\rangle_{\mathrm{HS}} + \frac{1}{2}\big\langle \Psi, (D\mathcal{K})_\rho[\Lgen\rho](\Psi)\big\rangle_{\mathrm{HS}}.
 \end{equation}
-The Carlen--Maas entropic Ricci curvature is $\kappa_{\CM}(\Lgen) \coloneqq \inf_{\rho > 0}\inf_{\Psi=\Psi^*:\,\mathcal{A}_\rho(\Psi,\Psi)>0} \frac{\mathcal{B}_\rho(\Psi,\Psi)}{\mathcal{A}_\rho(\Psi,\Psi)}$.
+The unassisted and complete Carlen--Maas entropic Ricci curvatures are
+\[
+  \kappa_{\CM}(\Lgen) \coloneqq \inf_{\rho > 0}\inf_{\substack{\Psi=\Psi^* \\ \mathcal{A}_\rho(\Psi,\Psi)>0}} \frac{\mathcal{B}_\rho(\Psi,\Psi)}{\mathcal{A}_\rho(\Psi,\Psi)},
+  \qquad
+  \kappa_{\CM}^{\cb}(\Lgen) \coloneqq \inf_{k \ge 1} \kappa_{\CM}(\Lgen \otimes \id_{M_k}).
+\]
 \end{definition}
 
-Note that at the tracial state $\tau = I/d$, $\tau(\G_1^{\Lgen}(X)) = \langle X, (-\Lgen)X\rangle_\tau$ and $\tau(\G_2^{\Lgen}(X)) = \|\Lgen X\|_\tau^2$, so the tracial Bakry--\'Emery quotient always equals the spectral gap $\lambda_1(\Lgen)$. All negative curvature phenomena below therefore occur strictly at non-tracial states $\rho \neq I/d$.
+At the tracial state $\tau = I/d$, $\tau(\G_1^{\Lgen}(X)) = \langle X, (-\Lgen)X\rangle_\tau$ and $\tau(\G_2^{\Lgen}(X)) = \|\Lgen X\|_\tau^2$, so the tracial Bakry--\'Emery quotient always equals the spectral gap $\lambda_1(\Lgen)$. All negative curvature phenomena below occur strictly at non-tracial states $\rho \neq I/d$.
 
 \section{Popa Commuting-Square Curvature Protection}\label{sec:popa}
 
-We first establish the exact algebraic mechanism by which commuting conditional expectations protect strict curvature positivity. Recall that a quadruple of tracial von Neumann algebras $\Nalg_0 \subset \Nalg_1,\Nalg_2 \subset \Malg$ forms a \emph{Popa commuting square}~\cite{Popa1983} if $\E_1\E_2 = \E_2\E_1 = \E_0$, where $\E_i = \E_{\Nalg_i}$.
-
-For any convex combination $\Lgen_p = p(\E_1-\id) + q(\E_2-\id)$ ($p,q>0$, $p+q=1$), bilinearity of $\G_1$ and $\G_2$ yields $\G_1^{\Lgen_p} = p\G_1^{(1)} + q\G_1^{(2)}$ and
+Recall that a quadruple of tracial von Neumann algebras $\Nalg_0 \subset \Nalg_1,\Nalg_2 \subset \Malg$ forms a \emph{Popa commuting square}~\cite{Popa1983} if $\E_1\E_2 = \E_2\E_1 = \E_0$, where $\E_i = \E_{\Nalg_i}$. For any convex combination $\Lgen_p = p(\E_1-\id) + q(\E_2-\id)$ ($p,q>0$, $p+q=1$), bilinearity yields $\G_1^{\Lgen_p} = p\G_1^{(1)} + q\G_1^{(2)}$ and
 \begin{equation}\label{eq:G2-bilinear}
   \G_2^{\Lgen_p}(X) \;=\; p^2 \G_2^{(1)}(X) + q^2 \G_2^{(2)}(X) + p q\,\Ccal_{12}(X),
 \end{equation}
@@ -169,41 +177,36 @@ where the symmetric cross-curvature operator is
 \end{equation}
 
 \begin{theorem}[Exact Popa Commuting-Square Cross-Curvature Identity and Protection]\label{thm:popa}
-Let $(\Malg,\tau)$ be any tracial von Neumann algebra and let $\E_1,\E_2$ be $\tau$-preserving conditional expectations onto unital $*$-subalgebras $\Nalg_1,\Nalg_2 \subset \Malg$ forming a Popa commuting square $\E_1\E_2 = \E_2\E_1 = \E_0$. For any $k \ge 1$ and any $X \in \Malg \otimes M_k(\mathbb{C})$, write $X_\perp \coloneqq (\id - \tilde{\E}_1)(\id - \tilde{\E}_2)(X)$, where $\tilde{\E}_i \coloneqq \E_i \otimes \id_{M_k}$. Then:
+Let $(\Malg,\tau)$ be any tracial von Neumann algebra and let $\E_1,\E_2$ be $\tau$-preserving conditional expectations onto unital von Neumann subalgebras $\Nalg_1,\Nalg_2 \subset \Malg$ forming a Popa commuting square $\E_1\E_2 = \E_2\E_1 = \E_0$. For any $k \ge 1$ and any $X \in \Malg \otimes M_k(\mathbb{C})$, set $X_\perp \coloneqq (\id - \tilde{\E}_1)(\id - \tilde{\E}_2)(X)$ with $\tilde{\E}_i \coloneqq \E_i \otimes \id_{M_k}$. Then:
 \begin{enumerate}[label=(\roman*),leftmargin=*]
   \item \textbf{Exact Cross-Curvature Positivity:} All cross terms between $\Nalg_1\ominus\Nalg_0$, $\Nalg_2\ominus\Nalg_0$, and $(\Nalg_1+\Nalg_2)^\perp$ cancel identically, yielding the operator identity
   \begin{equation}\label{eq:C12-exact}
     \Ccal_{12}(X) \;=\; \frac{1}{2}\Big(\tilde{\E}_0(X_\perp^* X_\perp) + \tilde{\E}_1(X_\perp^* X_\perp) + \tilde{\E}_2(X_\perp^* X_\perp) + X_\perp^* X_\perp\Big) \;\ge\; 0.
   \end{equation}
-  \item \textbf{Universal Complete Curvature Protection:} For all $p \in (0,1)$ with $q=1-p$, setting $\kappa_i \coloneqq \kappa_{\BE}^{\cb}(\E_i-\id)$,
+  \item \textbf{Universal Complete Curvature Protection:} For all $p \in (0,1)$ with $q=1-p$, setting $\kappa_i \coloneqq \kappa_{\BE}^{\cb}(\E_i-\id)$, we have $\kappa_i \ge \frac{1}{2}$ unconditionally and
   \begin{equation}\label{eq:popa-bound}
-    \kappa_{\BE}^{\cb}\!\big(p(\E_1-\id) + q(\E_2-\id)\big) \;\ge\; \min(p\,\kappa_1,\; q\,\kappa_2) \;>\; 0.
+    \kappa_{\BE}^{\cb}\!\big(p(\E_1-\id) + q(\E_2-\id)\big) \;\ge\; \min(p\,\kappa_1,\; q\,\kappa_2) \;\ge\; \frac{1}{2}\min(p,q) \;>\; 0.
   \end{equation}
-  \item \textbf{Sharpness:} Equality holds in~\eqref{eq:popa-bound} whenever an optimal witness for $\E_2$ (resp.\ $\E_1$) lies in $(\Nalg_1\ominus\Nalg_0)\otimes M_k$ (resp.\ $(\Nalg_2\ominus\Nalg_0)\otimes M_k$). In particular:
+  \item \textbf{Sharpness:} Equality holds in the first bound of~\eqref{eq:popa-bound} whenever an optimal witness for $\E_2$ (resp.\ $\E_1$) lies in $(\Nalg_1\ominus\Nalg_0)\otimes M_k$ (resp.\ $(\Nalg_2\ominus\Nalg_0)\otimes M_k$). In particular:
   \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
     \item For any mutually unbiased Cartan pair on $M_d(\mathbb{C})$ (e.g.\ computational and DFT/Walsh--Hadamard bases), $\kappa_{\BE}^{\cb}(\Lgen_p) = \min(p,1-p)\big(\frac{1}{2}+\frac{1}{d}\big)$ ($\frac{1}{4}+\frac{1}{2d}$ at $p=\frac{1}{2}$).
-    \item For commuting tensor factors $\Nalg_1 = M_n\otimes I_m$, $\Nalg_2 = I_n\otimes M_m$ inside $M_{nm}(\mathbb{C})$,
-    $\kappa_{\BE}^{\cb}(\Lgen_p) = \min\!\big(p(\frac{1}{2}+\frac{1}{m^2}),\, (1-p)(\frac{1}{2}+\frac{1}{n^2})\big)$ ($\frac{3}{8}$ for $n=m=2, p=\frac{1}{2}$).
-    \item For the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ acting in its $3$D irreducible representation, $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) = \frac{5}{12}$.
+    \item For commuting tensor factors $\Nalg_1 = M_n\otimes I_m$, $\Nalg_2 = I_n\otimes M_m$ inside $M_{nm}(\mathbb{C})$, we obtain $\kappa_{\BE}^{\cb}(\Lgen_p) = \min\!\big(p(\frac{1}{2}+\frac{1}{m^2}),\, (1-p)(\frac{1}{2}+\frac{1}{n^2})\big)$ ($\frac{3}{8}$ for $n=m=2$, $p=\frac{1}{2}$).
+    \item For the normal-subgroup square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$ in its $3$D irreducible representation, $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) = \frac{5}{12}$.
   \end{itemize}
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Decompose $X = X_0 + X_1 + X_2 + X_\perp$ orthogonally using the commuting projections $\tilde{\E}_1,\tilde{\E}_2$: $X_0 = \tilde{\E}_0(X)$, $X_1 = (\tilde{\E}_1-\tilde{\E}_0)(X) \in \Nalg_1\otimes M_k$, $X_2 = (\tilde{\E}_2-\tilde{\E}_0)(X) \in \Nalg_2\otimes M_k$, and $X_\perp = (\id-\tilde{\E}_1)(\id-\tilde{\E}_2)(X)$. Then $\Lgen_1 X = -(X_2+X_\perp) =: -Y_1$ and $\Lgen_2 X = -(X_1+X_\perp) =: -Y_2$. Since $\G_1^{(i)}$ annihilates $\Nalg_i\otimes M_k$, we have $2\G_1^{(1)}(X) = \tilde{\E}_1(Y_1^*Y_1)+Y_1^*Y_1$, $2\G_1^{(2)}(X) = \tilde{\E}_2(Y_2^*Y_2)+Y_2^*Y_2$, and
+Decompose $X = X_0 + X_1 + X_2 + X_\perp$ using the commuting projections $\tilde{\E}_1,\tilde{\E}_2$: $X_0 = \tilde{\E}_0(X)$, $X_1 = (\tilde{\E}_1-\tilde{\E}_0)(X) \in \Nalg_1\otimes M_k$, $X_2 = (\tilde{\E}_2-\tilde{\E}_0)(X) \in \Nalg_2\otimes M_k$, and $X_\perp = (\id-\tilde{\E}_1)(\id-\tilde{\E}_2)(X)$. Then $\Lgen_1 X = -(X_2+X_\perp) =: -Y_1$ and $\Lgen_2 X = -(X_1+X_\perp) =: -Y_2$. Since $\G_1^{(i)}$ annihilates $\Nalg_i\otimes M_k$, we have $2\G_1^{(1)}(X) = \tilde{\E}_1(Y_1^*Y_1)+Y_1^*Y_1$, $2\G_1^{(2)}(X) = \tilde{\E}_2(Y_2^*Y_2)+Y_2^*Y_2$, and
 \[
   -2\G_1^{(1)}(\Lgen_2 X, X) = 2\G_1^{(1)}(X_\perp, Y_1) = \tilde{\E}_1(X_\perp^* Y_1) + X_\perp^* Y_1,
 \]
-because $X_1 \in \Nalg_1\otimes M_k$ drops out of $\G_1^{(1)}$. Similarly $-2\G_1^{(2)}(\Lgen_1 X, X) = \tilde{\E}_2(X_\perp^* Y_2) + X_\perp^* Y_2$. Applying $\Lgen_1 = \tilde{\E}_1 - \id$ to $2\G_1^{(2)}(X)$ and using $\tilde{\E}_1\tilde{\E}_2 = \tilde{\E}_0$ gives
-\[
-  2\Lgen_1(\G_1^{(2)}(X)) = (\tilde{\E}_0 - \tilde{\E}_2 + \tilde{\E}_1 - \id)(Y_2^* Y_2).
-\]
-Now expand $Y_2^* Y_2 = X_1^* X_1 + X_1^* X_\perp + X_\perp^* X_1 + X_\perp^* X_\perp$:
+because $X_1 \in \Nalg_1\otimes M_k$ drops out of $\G_1^{(1)}$. Similarly $-2\G_1^{(2)}(\Lgen_1 X, X) = \tilde{\E}_2(X_\perp^* Y_2) + X_\perp^* Y_2$. Applying $\Lgen_1 = \tilde{\E}_1 - \id$ to $2\G_1^{(2)}(X)$ and using $\tilde{\E}_1\tilde{\E}_2 = \tilde{\E}_0$ gives $2\Lgen_1(\G_1^{(2)}(X)) = (\tilde{\E}_0 - \tilde{\E}_2 + \tilde{\E}_1 - \id)(Y_2^* Y_2)$. Expanding $Y_2^* Y_2 = X_1^* X_1 + X_1^* X_\perp + X_\perp^* X_1 + X_\perp^* X_\perp$:
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
-  \item Since $X_1 \in \Nalg_1\otimes M_k$, we have $X_1^* X_1 \in \Nalg_1\otimes M_k$, so $\tilde{\E}_1(X_1^* X_1) = X_1^* X_1$ and $\tilde{\E}_0(X_1^* X_1) = \tilde{\E}_2\tilde{\E}_1(X_1^* X_1) = \tilde{\E}_2(X_1^* X_1)$. Thus $(\tilde{\E}_0-\tilde{\E}_2+\tilde{\E}_1-\id)(X_1^* X_1) = 0$.
+  \item Since $X_1^* X_1 \in \Nalg_1\otimes M_k$, we have $\tilde{\E}_1(X_1^* X_1) = X_1^* X_1$ and $\tilde{\E}_0(X_1^* X_1) = \tilde{\E}_2\tilde{\E}_1(X_1^* X_1) = \tilde{\E}_2(X_1^* X_1)$, so $(\tilde{\E}_0-\tilde{\E}_2+\tilde{\E}_1-\id)(X_1^* X_1) = 0$.
   \item By the bimodule property of $\tilde{\E}_1$ and $\tilde{\E}_1(X_\perp) = 0$, we have $\tilde{\E}_1(X_1^* X_\perp) = X_1^*\tilde{\E}_1(X_\perp) = 0$ and $\tilde{\E}_0(X_1^* X_\perp) = \tilde{\E}_2\tilde{\E}_1(X_1^* X_\perp) = 0$. Hence $(\tilde{\E}_0-\tilde{\E}_2+\tilde{\E}_1-\id)(X_1^* X_\perp) = -(\tilde{\E}_2+\id)(X_1^* X_\perp)$, which cancels identically against the $X_1^* X_\perp$ term of $-2\G_1^{(2)}(X,\Lgen_1 X) = (\tilde{\E}_2+\id)(Y_2^* X_\perp)$. The adjoint $X_\perp^* X_1$ cancels identically with $-2\G_1^{(2)}(\Lgen_1 X, X)$.
 \end{itemize}
-By symmetry between indices $1$ and $2$, all $X_2^* X_2$, $X_2^* X_\perp$, and $X_\perp^* X_2$ terms cancel identically in $2\Lgen_2(\G_1^{(1)}(X)) - 2\G_1^{(1)}(\Lgen_2 X, X) - 2\G_1^{(1)}(X,\Lgen_2 X)$. Collecting the surviving $X_\perp^* X_\perp$ terms gives
+By symmetry between indices $1$ and $2$, all $X_2^* X_2$, $X_2^* X_\perp$, and $X_\perp^* X_2$ terms cancel identically as well. Collecting the surviving $X_\perp^* X_\perp$ terms gives
 \begin{align*}
   4\,\Ccal_{12}(X)
   &= \big[(\tilde{\E}_0-\tilde{\E}_2+\tilde{\E}_1-\id) + (\tilde{\E}_0-\tilde{\E}_1+\tilde{\E}_2-\id)
@@ -212,22 +215,22 @@ By symmetry between indices $1$ and $2$, all $X_2^* X_2$, $X_2^* X_\perp$, and $
 \end{align*}
 proving~(i) because each $\tilde{\E}_i$ is completely positive and $X_\perp^* X_\perp \ge 0$.
 
-For~(ii), substituting $\Ccal_{12}(X) \ge 0$ and $\G_2^{(i)}(X) \ge \kappa_i \G_1^{(i)}(X)$ into~\eqref{eq:G2-bilinear} yields
+For~(ii), for each $i \in \{1,2\}$ and $Y_i = (\id-\tilde{\E}_i)(X)$, $\G_2^{(i)}(X) - \frac{1}{2}\G_1^{(i)}(X) = \frac{1}{2}\tilde{\E}_i(Y_i^* Y_i) \ge 0$, so $\kappa_i \ge \frac{1}{2}$ holds in every tracial von Neumann algebra. Substituting $\Ccal_{12}(X) \ge 0$ and $\G_2^{(i)}(X) \ge \kappa_i \G_1^{(i)}(X)$ into~\eqref{eq:G2-bilinear} gives
 \begin{align*}
   \G_2^{\Lgen_p}(X) &\;\ge\; p^2 \kappa_1 \G_1^{(1)}(X) + q^2 \kappa_2 \G_1^{(2)}(X) \\
   &\;\ge\; \min(p\kappa_1, q\kappa_2)\,\big(p\G_1^{(1)}(X) + q\G_1^{(2)}(X)\big) = \min(p\kappa_1, q\kappa_2)\,\G_1^{\Lgen_p}(X).
 \end{align*}
-For~(iii), any $X = X_1 \in (\Nalg_1\ominus\Nalg_0)\otimes M_k$ has $X_\perp=0$ and $\G_1^{(1)}(X_1)=0$, so $\Ccal_{12}(X_1)=0$, $\G_2^{\Lgen_p}(X_1) = q^2\G_2^{(2)}(X_1)$, and $\G_1^{\Lgen_p}(X_1) = q\G_1^{(2)}(X_1)$. For MUB Cartan pairs or $A_4 = V_4\rtimes C_3$, $X_1 = \diag(d-1,-1,\dots,-1) \in \Nalg_1\ominus\Nalg_0$ attains $R(|0\rangle\langle 0|, X_1) = d-1$, giving exact ratio $q(\frac{1}{2}+\frac{1}{d})$ (and symmetrically $p(\frac{1}{2}+\frac{1}{d})$ on $\Nalg_2\ominus\Nalg_0$).
+For~(iii), any $X = X_1 \in (\Nalg_1\ominus\Nalg_0)\otimes M_k$ has $X_\perp=0$ and $\G_1^{(1)}(X_1)=0$, so $\Ccal_{12}(X_1)=0$, $\G_2^{\Lgen_p}(X_1) = q^2\G_2^{(2)}(X_1)$, and $\G_1^{\Lgen_p}(X_1) = q\G_1^{(2)}(X_1)$. For MUB Cartan pairs or $A_4 = V_4\rtimes C_3$, $X_1 = \diag(d-1,-1,\dots,-1) \in \Nalg_1\ominus\Nalg_0$ attains $R(|0\rangle\langle 0|, X_1) = d-1$, giving exact ratio $q(\frac{1}{2}+\frac{1}{d})$; for $M_2\otimes I_2$ and $I_2\otimes M_2$, the Bell witness $Y_{\mathrm{Bell}} \in (M_2\otimes I_2)\otimes M_2$ attains $R = 3$ and exact ratio $\frac{3}{8}$ at $p=\frac{1}{2}$ (certified in \texttt{verify\_zero\_float.py}, Certificate~5).
 \end{proof}
 
-\section{Universal $-1$ Curvature-Jump Law and Dimensional Dichotomy}\label{sec:minus-one}
+\section{Slow-Mode \texorpdfstring{$-1$}{-1} Shift, \texorpdfstring{$R_{\max}=1$}{Rmax=1} Non-Negativity, and Cartan Dichotomy}\label{sec:minus-one}
 
-We now show that breaking commutativity by an arbitrarily small unitary twist causes a weight-independent discontinuous jump of $-1$ in Bakry--\'Emery curvature. Let $\E_0:\Malg\to\Nalg$ be a $\tau$-preserving conditional expectation on $\Malg = M_d(\mathbb{C})$, let $H = H^* \in M_d(\mathbb{C})$ generate $U_\theta = e^{i\theta H}$ and the derivation $\delta(A) \coloneqq i[H,A]$, and set $\E_\theta(A) \coloneqq U_\theta \E_0(U_\theta^* A U_\theta) U_\theta^*$ and
+Let $\E_0:\Malg\to\Nalg$ be a $\tau$-preserving conditional expectation on $\Malg = M_d(\mathbb{C})$, let $H = H^* \in M_d(\mathbb{C})$ generate $U_\theta = e^{i\theta H}$ and $\delta(A) \coloneqq i[H,A]$, and set $\E_\theta(A) \coloneqq U_\theta \E_0(U_\theta^* A U_\theta) U_\theta^*$ and
 \begin{equation}\label{eq:Lptheta}
   \Lgen_{p,\theta} \;\coloneqq\; p(\E_0 - \id) + q(\E_\theta - \id), \qquad p \in (0,1),\; q = 1-p.
 \end{equation}
 
-\begin{theorem}[Exact Slow-Mode Master Identity and Universal $-1$ Jump]\label{thm:minus-one}
+\begin{theorem}[Exact Slow-Mode Master Identity and Universal $-1$ Shift]\label{thm:minus-one}
 Fix $k \ge 1$, $p \in (0,1)$, $q = 1-p$, and write $\tilde{\E}_0 = \E_0\otimes\id_{M_k}$, $\tilde{\delta}(A) = i[H\otimes I_k, A]$. For any $X_0 \in \Nalg \otimes M_k(\mathbb{C})$ and any $X_1 \in \kerop(\tilde{\E}_0)$, define $Y \coloneqq (\id-\tilde{\E}_0)(\tilde{\delta}(X_0)) \in \kerop(\tilde{\E}_0)$, $Z \coloneqq q Y - X_1 \in \kerop(\tilde{\E}_0)$, and $X_\theta \coloneqq X_0 + \theta X_1$. Then as $\theta \to 0^+$, $\G_1^{\Lgen_{p,\theta}}(X_\theta) = \theta^2 G_1 + O(\theta^3)$ and $\G_2^{\Lgen_{p,\theta}}(X_\theta) = \theta^2 G_2 + O(\theta^3)$ where
 \begin{align}
   G_1 &= \frac{1}{2}\big(\tilde{\E}_0(Z^* Z) + Z^* Z\big) + \frac{p q}{2}\big(\tilde{\E}_0(Y^* Y) + Y^* Y\big), \label{eq:G1-master}\\
@@ -235,25 +238,26 @@ Fix $k \ge 1$, $p \in (0,1)$, $q = 1-p$, and write $\tilde{\E}_0 = \E_0\otimes\i
 \end{align}
 In particular:
 \begin{enumerate}[label=(\roman*),leftmargin=*]
-  \item \textbf{Decoupling Optimality:} The fast-mode term $Z$ decouples with zero cross term and contributes curvature $\ge +\frac{1}{2}$. For fixed $X_0$, the curvature ratio is uniquely minimized at the slow-mode lift $Z=0$, i.e.\ $X_1 = q Y$.
-  \item \textbf{Weight-Independent $-1$ Curvature Shift:} Whenever $Y \neq 0$ and $\Tr(\rho\,\tilde{\E}_0(Y^*Y)) > 0$, setting $X_\theta = X_0 + q\theta Y$ gives, independently of $p \in (0,1)$,
+  \item \textbf{Decoupling Optimality:} The fast-mode term $Z$ decouples with zero cross term and satisfies $G_2^{(Z)} \ge \frac{1}{2}G_1^{(Z)}$. Hence for fixed $X_0$ and state $\rho$ with $\Tr(\rho\,\tilde{\E}_0(Y^*Y)) > 0$, the curvature ratio is minimized at the slow-mode lift $Z=0$ ($X_1 = q Y$), and uniquely so modulo $\kerop(\Tr(\rho\,\G_1^{(0)}(\cdot)))$ whenever $R(\rho,Y) > 0$ (in particular, uniquely for every faithful state $\rho > 0$).
+  \item \textbf{Weight-Independent $-1$ Slow-Mode Shift:} Whenever $Y \neq 0$ and $\Tr(\rho\,\tilde{\E}_0(Y^*Y)) > 0$, setting $X_\theta = X_0 + q\theta Y$ gives, independently of $p \in (0,1)$,
   \begin{equation}\label{eq:minus-one-ratio}
     \lim_{\theta\to 0^+} \frac{\Tr\!\big(\rho\,(\G_2^{\Lgen_{p,\theta}}\otimes\id_{M_k})(X_\theta)\big)}{\Tr\!\big(\rho\,(\G_1^{\Lgen_{p,\theta}}\otimes\id_{M_k})(X_\theta)\big)}
     \;=\; \frac{1}{2}\,\frac{1 - R(\rho,Y)}{1 + R(\rho,Y)}
     \;=\; \left(\frac{1}{2} + \frac{1}{1+R(\rho,Y)}\right) - 1.
   \end{equation}
+  In particular, the slow-mode limit is strictly negative if and only if $R(\rho, Y) > 1$.
   \item \textbf{Sharp Cartan Pinching Dichotomy:} For $\E_0 = \E_{\diag}$ on $M_d(\mathbb{C})$ ($d \ge 2$), Cauchy--Schwarz gives $R(\rho, Y) \le d-1$ for every $Y \in \kerop(\E_{\diag})$ and every unassisted state $\rho$ ($k=1$), so the slow-mode ratio is always $\ge -\frac{d-2}{2d}$. Equality is attained for every $d \ge 2$ and every $p \in (0,1)$ by the star-graph Hamiltonian $H_{\mathrm{star}} = \sum_{j=1}^{d-1}(|0\rangle\langle j| + |j\rangle\langle 0|)$, $X_0 = |0\rangle\langle 0|$, and pure state $|\psi\rangle = \frac{1}{\sqrt{d-1}}\sum_{j=1}^{d-1}|j\rangle$, yielding
   \begin{equation}\label{eq:cartan-jump}
     \kappa_{\BE}^{\sa}(\Lgen_{p,0}) = +\frac{1}{2}+\frac{1}{d}
-    \quad\xrightarrow{\;\theta\to 0^+\;}\quad
-    \lim_{\theta\to 0^+} \kappa_{\BE}^{\sa}(\Lgen_{p,\theta}) \;\le\; -\frac{d-2}{2d} \;=\; -\frac{1}{2}+\frac{1}{d},
+    \quad\text{versus}\quad
+    \limsup_{\theta\to 0^+} \kappa_{\BE}^{\sa}(\Lgen_{p,\theta}) \;\le\; -\frac{d-2}{2d} \;=\; -\frac{1}{2}+\frac{1}{d},
   \end{equation}
   which is strictly negative for every $d \ge 3$ and strictly bounded below by $-\frac{1}{2}$.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Since $X_0 \in \Nalg\otimes M_k$ and $X_1 \in \kerop(\tilde{\E}_0)$, we have $\G_1^{(0)}(X_\theta) = \frac{\theta^2}{2}(\tilde{\E}_0(X_1^* X_1) + X_1^* X_1)$ identically. By unitary covariance $\G_1^{(\theta)}(X_\theta) = \tilde{U}_\theta \G_1^{(0)}(\tilde{U}_\theta^* X_\theta \tilde{U}_\theta)\tilde{U}_\theta^*$ and
+Since $X_0 \in \Nalg\otimes M_k$ and $X_1 \in \kerop(\tilde{\E}_0)$, $\G_1^{(0)}(X_\theta) = \frac{\theta^2}{2}(\tilde{\E}_0(X_1^* X_1) + X_1^* X_1)$ identically. By unitary covariance $\G_1^{(\theta)}(X_\theta) = \tilde{U}_\theta \G_1^{(0)}(\tilde{U}_\theta^* X_\theta \tilde{U}_\theta)\tilde{U}_\theta^*$ and
 \[
   \tilde{U}_\theta^*(X_0 + \theta X_1)\tilde{U}_\theta = \underbrace{\big(X_0 - \theta \tilde{\E}_0(\tilde{\delta}(X_0))\big)}_{\in \Nalg\otimes M_k} + \theta\,\underbrace{(X_1 - Y)}_{\in \kerop(\tilde{\E}_0)} + O(\theta^2),
 \]
@@ -263,21 +267,16 @@ we obtain $\G_1^{(\theta)}(X_\theta) = \frac{\theta^2}{2}\big(\tilde{\E}_0((X_1-
 \end{equation}
 yields $G_1 = \frac{1}{2}(\tilde{\E}_0(M) + M)$, proving~\eqref{eq:G1-master}.
 
-For $G_2$, expand $\Lgen_{p,\theta}(X_\theta) = p(-\theta X_1) + q(\theta Y - \theta X_1) + O(\theta^2) = \theta Z + O(\theta^2)$ using $\E_\theta = \E_0 + \theta[\delta,\E_0] + O(\theta^2)$ and $[\delta,\E_0](X_0) = Y$. Substituting $\G_1^{\Lgen_{p,\theta}}(X_\theta) = \theta^2 G_1 + O(\theta^3)$ into~\eqref{eq:G2}:
-\begin{itemize}[leftmargin=1.5em,itemsep=1pt]
-  \item The first term contributes $\frac{1}{2}\Lgen_0(G_1) = \frac{1}{4}(\tilde{\E}_0(M) - M)$.
-  \item For the second and third terms, since $\tilde{U}_\theta^*(\theta Z)\tilde{U}_\theta = \theta Z + O(\theta^2)$ with $Z \in \kerop(\tilde{\E}_0)$, we have
-  \begin{align*}
-    -\frac{1}{2}\big(\G_1^{\Lgen_{p,\theta}}(\theta Z, X_\theta) + \text{h.c.}\big)
-    &= -\frac{\theta^2}{4}\Big[\tilde{\E}_0\big(Z^*(p A + q B) + (p A + q B)^* Z\big) \\
-    &\qquad\qquad + Z^*(p A + q B) + (p A + q B)^* Z\Big] + O(\theta^3) \\
-    &= \frac{\theta^2}{2}\big(\tilde{\E}_0(Z^* Z) + Z^* Z\big) + O(\theta^3),
-  \end{align*}
-  because $p A + q B = -Z$.
-\end{itemize}
-Adding both pieces and substituting $M = Z^* Z + p q\,Y^* Y$ gives~\eqref{eq:G2-master}. Claims~(i) and~(ii) follow immediately since $\frac{3}{4}\tilde{\E}_0(Z^*Z) + \frac{1}{4}Z^*Z \ge \frac{1}{2}\cdot\frac{1}{2}(\tilde{\E}_0(Z^*Z)+Z^*Z)$ and $p q$ cancels identically at $Z=0$.
+For $G_2$, expand $\Lgen_{p,\theta}(X_\theta) = p(-\theta X_1) + q(\theta Y - \theta X_1) + O(\theta^2) = \theta Z + O(\theta^2)$ using $\E_\theta = \E_0 + \theta[\delta,\E_0] + O(\theta^2)$ and $[\delta,\E_0](X_0) = Y$. Substituting $\G_1^{\Lgen_{p,\theta}}(X_\theta) = \theta^2 G_1 + O(\theta^3)$ into~\eqref{eq:G2}: the first term contributes $\frac{1}{2}\Lgen_0(G_1) = \frac{1}{4}(\tilde{\E}_0(M) - M)$, while the remaining two terms give
+\begin{align*}
+  -\frac{1}{2}\big(\G_1^{\Lgen_{p,\theta}}(\theta Z, X_\theta) + \text{h.c.}\big)
+  &= -\frac{\theta^2}{4}\Big[\tilde{\E}_0\big(Z^*(p A + q B) + (p A + q B)^* Z\big) \\
+  &\qquad\qquad + Z^*(p A + q B) + (p A + q B)^* Z\Big] + O(\theta^3) \\
+  &= \frac{\theta^2}{2}\big(\tilde{\E}_0(Z^* Z) + Z^* Z\big) + O(\theta^3),
+\end{align*}
+because $p A + q B = -Z$. Adding both pieces and substituting $M = Z^* Z + p q\,Y^* Y$ proves~\eqref{eq:G2-master}. Claims~(i) and~(ii) follow immediately since $\frac{3}{4}\tilde{\E}_0(Z^*Z) + \frac{1}{4}Z^*Z \ge \frac{1}{2}\cdot\frac{1}{2}(\tilde{\E}_0(Z^*Z)+Z^*Z)$ and $p q$ cancels at $Z=0$.
 
-For~(iii), if $Y \in \kerop(\E_{\diag})$ (zero diagonal) and $|\psi\rangle \in \mathbb{C}^d$ is any unit vector, Cauchy--Schwarz on each row $k$ (at most $d-1$ terms $j\neq k$) gives
+For~(iii), if $Y \in \kerop(\E_{\diag})$ and $|\psi\rangle \in \mathbb{C}^d$ is any unit vector, Cauchy--Schwarz on each row $k$ (at most $d-1$ terms $j\neq k$) gives
 \begin{align*}
   \langle\psi|Y^* Y|\psi\rangle &= \sum_{k=1}^d \Big|\sum_{j\neq k} Y_{kj}\psi_j\Big|^2 \\
   &\le (d-1)\sum_{k=1}^d\sum_{j\neq k}|Y_{kj}\psi_j|^2 = (d-1)\langle\psi|\E_{\diag}(Y^*Y)|\psi\rangle,
@@ -285,25 +284,57 @@ For~(iii), if $Y \in \kerop(\E_{\diag})$ (zero diagonal) and $|\psi\rangle \in \
 so $R(|\psi\rangle\langle\psi|,Y) \le d-1$. For $H_{\mathrm{star}}$ and $X_0 = |0\rangle\langle 0|$, $Y = i[H_{\mathrm{star}}, X_0]$ has $Y_{0j}=-i$, $Y_{j0}=+i$ ($j\ge 1$), so $Y^2 = (d-1)|0\rangle\langle 0| + \sum_{j,\ell=1}^{d-1}|j\rangle\langle\ell|$ and $\E_{\diag}(Y^2) = \diag(d-1,1,\dots,1)$. On $|\psi\rangle = \frac{1}{\sqrt{d-1}}\sum_{j=1}^{d-1}|j\rangle$, we obtain $\langle\psi|Y^2|\psi\rangle = d-1$ and $\langle\psi|\E_{\diag}(Y^2)|\psi\rangle = 1$, attaining $R = d-1$ and $\frac{1}{2}\frac{1-(d-1)}{1+(d-1)} = -\frac{d-2}{2d}$.
 \end{proof}
 
-\begin{theorem}[Universal Positivity in $d=2$]\label{thm:qubit}
-On $M_2(\mathbb{C})$, for every pair of Cartan pinchings $\E_0,\E_\theta$ ($\theta \in (0,\pi/2)$) and every $p \in (0,1)$ with $q=1-p$, the generator $\Lgen_{p,\theta} = p(\E_0-\id) + q(\E_\theta-\id)$ has strictly positive spectral gap
+\begin{theorem}[Self-Contained Universal Positivity in $d=2$ via Popa Reduction]\label{thm:qubit}
+On $M_2(\mathbb{C})$, for every pair of non-commuting Cartan pinchings $\E_0,\E_\theta$ ($\theta \in (0,\pi/2)$) and every $p \in (0,1)$ with $q=1-p$, the generator $\Lgen_{p,\theta} = p(\E_0-\id) + q(\E_\theta-\id)$ has strictly positive spectral gap
 \[
   \lambda_1(p,\theta) \;=\; \frac{1 - \sqrt{1 - 4 p q \sin^2(2\theta)}}{2} \;>\; 0
 \]
-and strictly positive complete Bakry--\'Emery and Carlen--Maas curvature $\kappa_{\CM}^{\cb}(\Lgen_{p,\theta}) > 0$ (with $\kappa_{\BE}^{(1)}(\Lgen_{p,\theta}) = \lambda_1(p,\theta) > 0$). No negative curvature jump occurs in $d=2$.
+and admits an exact Popa commuting-square representation $\Lgen_{p,\theta} = \lambda_2(\E_{\tilde{\sigma}_1}-\id) + \lambda_1(\E_{\tilde{\sigma}_2}-\id)$ ($\lambda_1+\lambda_2=1$) in a rotated orthogonal Pauli basis $\{\tilde{\sigma}_1,\tilde{\sigma}_2\}$. Consequently, by Theorem~\ref{thm:popa}(ii)--(iii),
+\[
+  \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;=\; \kappa_{\BE}^{(1)}(\Lgen_{p,\theta}) \;=\; \kappa_{\BE}^{\sa}(\Lgen_{p,\theta}) \;=\; \lambda_1(p,\theta) \;>\; 0,
+\]
+and $\kappa_{\CM}^{\cb}(\Lgen_{p,\theta}) > 0$~\cite{ErikssonC06}. No negative curvature jump occurs in $d=2$.
 \end{theorem}
 
 \begin{proof}
-Up to unitary equivalence, $\E_0$ projects onto $\mathrm{span}\{I,\sigma_z\}$ and $\E_\theta$ projects onto $\mathrm{span}\{I, \cos(2\theta)\sigma_z + \sin(2\theta)\sigma_x\}$. Thus $\Lgen_{p,\theta}$ is an ergodic, tracial, Pauli-diagonalizable qubit Lindblad generator with Bloch decay rates $1$ along $\sigma_y$ and $\lambda_\pm = \frac{1 \pm \sqrt{1 - 4 p q \sin^2(2\theta)}}{2}$ in the $(\sigma_x,\sigma_z)$-plane. Since $0 < 4pq\sin^2(2\theta) \le 4pq \le 1$, the discriminant satisfies $1 - 4pq\sin^2(2\theta) \ge (p-q)^2 \ge 0$, whence $0 < \lambda_1 \le \lambda_2 < 1$. By the universal qubit curvature positivity theorem~\cite{ErikssonC06} (exact discrete Ando-concavity SOS on $M_2(\mathbb{C})$), every ergodic tracial GNS-symmetric qubit QMS has strictly positive complete curvature $\kappa_\theta^{\cb} > 0$ for every symmetric Kubo--Ando mean, and in Theorem~\ref{thm:minus-one}(iii) the $d=2$ slow-mode jump limit vanishes identically ($-\frac{2-2}{4}=0$) because every traceless diagonal $X_0 \propto \sigma_z$ satisfies $Y^2 \propto I_2 \implies \Lgen_0(Y^2) = 0$.
+Up to unitary equivalence, $\E_0$ projects onto $\mathrm{span}\{I,\sigma_z\}$ and $\E_\theta$ projects onto $\mathrm{span}\{I, \cos(2\theta)\sigma_z + \sin(2\theta)\sigma_x\}$. On traceless Hermitian matrices in the Bloch basis $(\sigma_x,\sigma_z,\sigma_y)$, $-\Lgen_{p,\theta}$ has eigenvalue $1$ along $\sigma_y$ and restricts on $\mathrm{span}\{\sigma_x,\sigma_z\}$ to the symmetric $2\times 2$ matrix with trace $1$ and determinant $p q \sin^2(2\theta)$. Its discriminant satisfies $1 - 4pq\sin^2(2\theta) \ge (p-q)^2 \ge 0$, giving two orthogonal eigen-axes $\tilde{\sigma}_1, \tilde{\sigma}_2$ in the $(\sigma_x,\sigma_z)$-plane with eigenvalues $0 < \lambda_1(p,\theta) \le \lambda_2(p,\theta) < 1$ and $\lambda_1+\lambda_2 = 1$. Since $\tilde{\sigma}_1 \perp \tilde{\sigma}_2$, the corresponding Cartan pinchings $\E_{\tilde{\sigma}_1}, \E_{\tilde{\sigma}_2}$ form a mutually unbiased Popa commuting square with $\E_{\tilde{\sigma}_i}(X) - X$ acting as $0$ on $\tilde{\sigma}_i$ and $-1$ on the two orthogonal Pauli axes. Comparing eigenvalues on $\{\tilde{\sigma}_1,\tilde{\sigma}_2,\sigma_y\}$ gives the exact operator identity $\Lgen_{p,\theta} = \lambda_2(\E_{\tilde{\sigma}_1}-\id) + \lambda_1(\E_{\tilde{\sigma}_2}-\id)$. Applying Theorem~\ref{thm:popa}(ii)--(iii) with $\kappa_{\BE}^{\cb}(\E_{\tilde{\sigma}_i}-\id) = 1$ yields $\kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) = \min(\lambda_2,\lambda_1) = \lambda_1(p,\theta) > 0$.
 \end{proof}
 
-\section{Exact $\frac{3}{2}$-Ancilla Amplification and Breaking the $-\frac{1}{2}$ Floor}\label{sec:three-halves}
+Crucially, the condition $R_{\max}(\Nalg \subset \Malg) > 1$ in Theorem~\ref{thm:minus-one}(ii) is sharp even in dimensions $d \ge 3$: two-block reflection subalgebras (such as $M_{d-1}(\mathbb{C})\oplus\mathbb{C} \subset M_d(\mathbb{C})$ or order-$2$ subgroup centralizers) satisfy $R(\rho,Y) \equiv 1$ identically and cannot become negatively curved at $p = \frac{1}{2}$.
 
-In Theorem~\ref{thm:minus-one}, the ansatz $X_\theta = X_0 + \theta X_1$ assumed zero $O(1)$ component in $\kerop(\tilde{\E}_0)$. On an entangled ancilla $|\Omega_d\rangle = \frac{1}{\sqrt{d}}\sum_{t=0}^{d-1}|t\rangle|t\rangle \in \mathbb{C}^d \otimes \mathbb{C}^d$, however, the single-expectation carr\'e du champ $\langle\Omega_d|(\G_1^{(0)}\otimes\id_d)(W,W)|\Omega_d\rangle$ possesses a large $O(1)$ kernel: for a single-row ancilla operator $W = \sum_{t=0}^{d-1} W^{(t)} \otimes |0\rangle\langle t|$ with $W^{(t)} \in \kerop(\E_{\diag})$, we have
+\begin{proposition}[Global Complete Non-Negativity for Order-$2$ Reflection Pairs]\label{prop:reflection-sos}
+Let $\alpha_1,\alpha_2$ be any two involutive $*$-automorphisms ($\alpha_i^2 = \id$) of a tracial von Neumann algebra $(\Malg,\tau)$ preserving $\tau$, so $\E_i \coloneqq \frac{1}{2}(\id+\alpha_i)$ are $\tau$-preserving conditional expectations with $R(\rho, Y) \equiv 1$ on $\kerop(\tilde{\E}_i)$. For $\Lgen_{1/2} \coloneqq \frac{1}{2}(\E_1-\id) + \frac{1}{2}(\E_2-\id)$, any $k \ge 1$, and any $X \in \Malg \otimes M_k(\mathbb{C})$, set $A_i \coloneqq \tilde{\alpha}_i(X) - X$, $B_1 \coloneqq \tilde{\alpha}_1(A_2)$, and $B_2 \coloneqq \tilde{\alpha}_2(A_1)$. Then
+\begin{equation}\label{eq:refl-sos}
+  64\,(\G_2^{\Lgen_{1/2}}\otimes\id_{M_k})(X)
+  \;=\; 2(A_1+A_2)^*(A_1+A_2) + (B_1-A_1)^*(B_1-A_1) + (B_2-A_2)^*(B_2-A_2) \;\ge\; 0,
+\end{equation}
+so $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) \ge 0$ globally for all $d \ge 2$ and all angles. Moreover, this zero lower bound is attained exactly by the non-commuting order-$2$ reflection pair $H_1, H_2 \le S_3$ in $M_6(\mathbb{C})$ (Section~\ref{sec:gauge}).
+\end{proposition}
+
+\begin{proof}
+Since $\tilde{\alpha}_i$ is a $*$-automorphism with $\tilde{\alpha}_i^2 = \id$, we have $\Lgen_{1/2}(X) = \frac{1}{4}(A_1+A_2)$ and $\tilde{\alpha}_i(A_i) = -A_i$. Direct expansion of~\eqref{eq:G1} gives $8\G_1^{\Lgen_{1/2}}(X) = A_1^* A_1 + A_2^* A_2$. Applying $\tilde{\alpha}_1$ to $A_2^* A_2$ gives $B_1^* B_1$, while $\tilde{\alpha}_1(A_1^* A_1) = A_1^* A_1$, so $32\Lgen_{1/2}(\G_1^{\Lgen_{1/2}}(X)) = (B_1^* B_1 - A_2^* A_2) + (B_2^* B_2 - A_1^* A_1)$. For the remaining two terms of~\eqref{eq:G2}, using $\tilde{\alpha}_1(\Lgen_{1/2} X) - \Lgen_{1/2} X = \frac{1}{4}(-2A_1 + B_1 - A_2)$ and $\tilde{\alpha}_2(\Lgen_{1/2} X) - \Lgen_{1/2} X = \frac{1}{4}(-2A_2 + B_2 - A_1)$ gives
+\begin{align*}
+  -32\big(\G_1(\Lgen_{1/2}X, X) + \G_1(X, \Lgen_{1/2}X)\big)
+  &= \big((2A_1 - B_1 + A_2)^* A_1 + (2A_2 - B_2 + A_1)^* A_2\big) + \text{h.c.} \\
+  &= 4A_1^*A_1 + 4A_2^*A_2 + 2(A_1^*A_2 + A_2^*A_1) \\
+  &\quad - (B_1^*A_1 + A_1^*B_1) - (B_2^*A_2 + A_2^*B_2).
+\end{align*}
+Adding $32\Lgen_{1/2}(\G_1^{\Lgen_{1/2}}(X))$ yields
+\[
+  64\,\G_2^{\Lgen_{1/2}}(X)
+  = 3A_1^*A_1 + 3A_2^*A_2 + 2(A_1^*A_2 + A_2^*A_1) + B_1^*B_1 + B_2^*B_2
+    - (B_1^*A_1 + A_1^*B_1) - (B_2^*A_2 + A_2^*B_2),
+\]
+which rearranges identically into~\eqref{eq:refl-sos}.
+\end{proof}
+
+\section{Exact \texorpdfstring{$\frac{3}{2}$}{3/2}-Ancilla Amplification and Breaking the \texorpdfstring{$-\frac{1}{2}$}{-1/2} Floor}\label{sec:three-halves}
+
+On an entangled ancilla $|\Omega_d\rangle = \frac{1}{\sqrt{d}}\sum_{t=0}^{d-1}|t\rangle|t\rangle \in \mathbb{C}^d \otimes \mathbb{C}^d$, the single-expectation carr\'e du champ $\langle\Omega_d|(\G_1^{(0)}\otimes\id_d)(W,W)|\Omega_d\rangle$ possesses a large $O(1)$ kernel: for a single-row ancilla operator $W = \sum_{t=0}^{d-1} W^{(t)} \otimes |0\rangle\langle t|$ with $W^{(t)} \in \kerop(\E_{\diag})$,
 \[
   \langle\Omega_d|(\G_1^{(0)}\otimes\id_d)(W,W)|\Omega_d\rangle = 0 \quad\Longleftrightarrow\quad W^{(t)}|t\rangle = 0 \;\;\forall\, t \in \{0,\dots,d-1\},
 \]
-leaving $d-1$ free columns in every $W^{(t)}$. Including $W_0$ at $O(1)$ couples the fast kernel to the slow mode at $O(\theta^2)$ via Schur complementation, strictly amplifying the negative curvature jump by an exact factor of $\frac{3}{2}$ in every dimension $d \ge 2$.
+leaving $d-1$ free columns in every $W^{(t)}$. Including $W_0$ at $O(1)$ couples this kernel to the slow mode at $O(\theta^2)$ via Schur complementation, amplifying the negative curvature jump by an exact factor of $\frac{3}{2}$ in every dimension $d \ge 2$.
 
 \begin{theorem}[Exact $\frac{3}{2}$-Ancilla Amplification Law]\label{thm:three-halves}
 Let $d \ge 2$, $p \in (0,1)$, $q = 1-p$, let $H = J_d - I_d$ be the complete-graph adjacency Hamiltonian on $\mathbb{C}^d$, and let $\Lgen_{p,\theta} = p(\E_{\diag}-\id) + q(\E_\theta-\id)$. Consider the $S_d$-symmetric three-parameter ancilla witness $X_\theta(a,b,c) = \sum_{t=0}^{d-1} X_\theta^{(t)} \otimes |0\rangle\langle t| \in M_d(\mathbb{C}) \otimes M_d(\mathbb{C})$ defined by
@@ -312,7 +343,7 @@ Let $d \ge 2$, $p \in (0,1)$, $q = 1-p$, let $H = J_d - I_d$ be the complete-gra
   + a\sum_{j\neq t}|t\rangle\langle j| + b\sum_{\substack{j,k\neq t\\ j\neq k}}|j\rangle\langle k|
   + i\theta c\sum_{j\neq t}|j\rangle\langle t|.
 \end{equation}
-Evaluated at the maximally entangled state $|\Omega_d\rangle = \frac{1}{\sqrt{d}}\sum_{t=0}^{d-1}|t\rangle|t\rangle$, both $\G_1$ and $\G_2$ vanish at orders $O(1)$ and $O(\theta)$, and their $O(\theta^2)$ coefficients $G_{1,2}, G_{2,2}$ satisfy:
+Evaluated at $|\Omega_d\rangle = \frac{1}{\sqrt{d}}\sum_{t=0}^{d-1}|t\rangle|t\rangle$, both $\G_1$ and $\G_2$ vanish identically at orders $O(1)$ and $O(\theta)$, and their $O(\theta^2)$ coefficients $G_{1,2}, G_{2,2}$ satisfy for all $d \ge 2$, $p \in (0,1)$, and $a,b,c \in \mathbb{R}$:
 \begin{enumerate}[label=(\roman*),leftmargin=*]
   \item Setting $c = c^*(a,p) \coloneqq q\big(a + \frac{d}{d-1}\big)$ yields exact $p$-factorization:
   \begin{align}
@@ -336,29 +367,38 @@ Evaluated at the maximally entangled state $|\Omega_d\rangle = \frac{1}{\sqrt{d}
   \end{equation}
   where $G_{1,2} = \frac{2 d^5}{(d-1)(3d-2)^2}\,p(1-p) > 0$. Consequently, for every $d \ge 2$ and every $p \in (0,1)$,
   \begin{equation}\label{eq:three-halves-bound}
-    \lim_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; -\frac{3}{4} + \frac{3}{2d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right).
+    \limsup_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \;\le\; -\frac{3(d-2)}{4d} \;=\; -\frac{3}{4} + \frac{3}{2d} \;=\; \frac{3}{2}\!\left(-\frac{d-2}{2d}\right).
   \end{equation}
   In particular, $-\frac{3(d-2)}{4d} = -\frac{1}{2}$ at $d=6$, and $-\frac{3(d-2)}{4d} < -\frac{1}{2}$ holds for every $d \ge 7$ ($-\frac{15}{28}$ at $d=7$, approaching $-\frac{3}{4}$ as $d\to\infty$).
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-For $X = \sum_t X^{(t)}\otimes |0\rangle\langle t|$, direct contraction with $|\Omega_d\rangle$ gives $\langle\Omega_d|(\G_\alpha\otimes\id_d)(X,X)|\Omega_d\rangle = \frac{1}{d}\sum_{t_1,t_2=0}^{d-1} \G_\alpha(X^{(t_1)}, X^{(t_2)})_{t_1,t_2}$. By $S_d$-equivariance of $H=J_d-I_d$ and~\eqref{eq:bell-witness}, this reduces to $\G_\alpha(X^{(0)}, X^{(0)})_{0,0} + (d-1)\G_\alpha(X^{(0)}, X^{(1)})_{0,1}$. Because column $t$ of the off-diagonal $O(1)$ part $W_0^{(t)}$ vanishes, $(W_0^{(t)})^* W_0^{(s)}$ has zero $(t,s)$ entry for all $t,s$, so $O(1)$ and $O(\theta)$ contributions to both $\G_1$ and $\G_2$ vanish identically.
+Direct contraction with $|\Omega_d\rangle$ gives $\langle\Omega_d|(\G_\alpha\otimes\id_d)(X_\theta)|\Omega_d\rangle = \frac{1}{d}\sum_{t_1,t_2=0}^{d-1}\G_\alpha(X_\theta^{(t_1)}, X_\theta^{(t_2)})_{t_1,t_2}$. By $S_d$-equivariance of $H=J_d-I_d$ and~\eqref{eq:bell-witness}, this reduces to $F_\alpha(\theta) \coloneqq \G_\alpha(X_\theta^{(0)}, X_\theta^{(0)})_{0,0} + (d-1)\G_\alpha(X_\theta^{(0)}, X_\theta^{(1)})_{0,1}$.
 
-Using $\delta(M)_{ij} = i[J_d - I_d, M]_{ij} = i\big(\sum_r M_{rj} - \sum_s M_{is}\big)$ and expanding $\E_\theta = \E_{\diag} + \theta[\delta,\E_{\diag}] + \frac{\theta^2}{2}[\delta,[\delta,\E_{\diag}]] + O(\theta^3)$ yields the exact $O(\theta^2)$ quadratic forms
+\emph{Vanishing of $O(1)$ and $O(\theta)$ terms for all $d \ge 2$.} Write $X_\theta^{(t)} = D^{(t)} + W_0^{(t)} + i\theta c K^{(t)}$ with real matrices $D^{(t)}, W_0^{(t)}, K^{(t)}$. Since $W_0^{(t)}|t\rangle = 0$ and $\E_{\diag}(W_0^{(t)})=0$, both $(W_0^{(t)})^* W_0^{(s)}$ and $\E_{\diag}((W_0^{(t)})^* W_0^{(s)})$ have zero $(t,s)$ entry for all $t,s$, so $\G_1^{(0)}$ vanishes at $O(1)$. Moreover, $\Lgen_{p,0}(X_0^{(t)}) = -W_0^{(t)}$ also has zero $t$-th column, so $\G_2^{(0)}(X_0)$ vanishes at $O(1)$ as well. Under entrywise complex conjugation, $\overline{U_{-\theta}} = \overline{e^{-i\theta H}} = e^{i\theta H} = U_\theta$ and $\overline{X_{-\theta}^{(t)}} = X_\theta^{(t)}$ (as $D^{(t)}, W_0^{(t)}, H$ are real and $i\theta c K^{(t)}$ is purely imaginary). Because $\E_{\diag}$ commutes with complex conjugation, $\overline{\Lgen_{p,-\theta}(\overline{M})} = \Lgen_{p,\theta}(M)$, whence $F_\alpha(-\theta) = \overline{F_\alpha(\theta)} = F_\alpha(\theta)$ (since $F_\alpha(\theta) \in \mathbb{R}$). Thus $F_1(\theta)$ and $F_2(\theta)$ are even functions of $\theta$, so their $O(\theta)$ terms vanish identically for every $d \ge 2$.
+
+\emph{Explicit $S_{\{0,1\}}$-equivariant all-$d$ derivation of~\eqref{eq:G12-exact}--\eqref{eq:G22-exact}.} Let $\delta(M) = i[J_d - I_d, M]$; its entries are $\delta(M)_{jk} = i(\sum_r M_{rk} - \sum_s M_{js})$. For $X_0^{(0)} = D^{(0)} + W_0^{(0)}$, every column sum of $X_0^{(0)}$ on index $0$ equals $1$ while on $j\neq 0$ it equals $-\frac{1}{d-1} + a + (d-2)b$, and every row sum on $0$ equals $1 + (d-1)a$ while on $j\neq 0$ it equals $-\frac{1}{d-1} + (d-2)b$. Subtracting gives the exact $O(\theta)$ derivation vector on column $0$:
+\[
+  \big(\delta(X_0^{(0)})|0\rangle\big)_0 = -i(d-1)a, \qquad
+  \big(\delta(X_0^{(0)})|0\rangle\big)_j = i\Big(1 + \frac{1}{d-1} - (d-2)b\Big) \quad (j \neq 0).
+\]
+However, subtracting the diagonal projection $i\theta\,\E_{\diag}(\delta(X_0^{(0)}))$ and conjugating by $U_\theta^*$ leaves the exact $\E_\theta$-gradient vector on column $0$ purely off-diagonal with entry $i\theta\big(c - a - \frac{d}{d-1}\big)$ for every $j \neq 0$, while the $\E_0$-gradient vector on column $0$ has entry $i\theta c$ for every $j \neq 0$. Summing over the $d-1$ off-diagonal entries $j\neq 0$ and the $S_d$-contraction $(0,0) + (d-1)(0,1)$ yields
 \[
   G_{1,2}(d,p,a,b,c) = \frac{d}{2(d-1)}\Big(p(d-1)^2 c^2 + q\big((d-1)(a-c)+d\big)^2\Big),
 \]
-which minimizes in $c$ at $c^*(a,p) = q\big(a+\frac{d}{d-1}\big)$ to produce~\eqref{eq:G12-exact}, and substituting $c^*(a,p)$ into the $O(\theta^2)$ expansion of $\G_2$ yields~\eqref{eq:G22-exact} (certified symbolically for $d=2,\dots,8$ in \texttt{verify\_zero\_float.py} and universally for all $d \in \mathbb{Z}$ after clearing denominators by $8d(d-1)^2$ in Lean~4.36.0 theorem \texttt{bell\_two\_square\_master\_sos}). Expanding the right-hand side of~\eqref{eq:two-square-sos} matches~\eqref{eq:G12-exact}--\eqref{eq:G22-exact} term by term. Setting both squared linear forms in~\eqref{eq:two-square-sos} to zero yields~\eqref{eq:abc-opt}, where $(d-1)a^*(d) + d = \frac{2d^2}{3d-2} > 0$, giving $G_{1,2} > 0$ and exact ratio $-\frac{3(d-2)}{4d}$. Finally, $-\frac{3(d-2)}{4d} < -\frac{1}{2} \iff 3(d-2) > 2d \iff d \ge 7$.
+whose unique minimum in $c$ is $c^*(a,p) = q\big(a+\frac{d}{d-1}\big)$, yielding~\eqref{eq:G12-exact} identically for all $d \ge 2$. Similarly, every matrix product in $\G_2(X_\theta^{(0)}, X_\theta^{(0)})_{0,0} + (d-1)\G_2(X_\theta^{(0)}, X_\theta^{(1)})_{0,1}$ lives inside the $S_{\{0,1\}}$-invariant subalgebra of $M_d(\mathbb{C})$ generated by $I_d, J_d, |0\rangle\langle 0|, |1\rangle\langle 1|, |0\rangle\langle 1|, |1\rangle\langle 0|$ and sums over the $d-2$ spectator indices $j \ge 2$. Counting spectator multiplicities shows that $(d-1)\,G_{2,2}(d,p,a,b)/(pq)$ is a polynomial of degree at most $2$ in $(a,b)$ and degree at most $4$ in $d$ (at most $3$ sums over spectator indices plus the global factor $d-1$). Because a polynomial of degree $\le 4$ in $d$ is uniquely determined by $5$ values of $d$, the exact rational verification of~\eqref{eq:G22-exact} across all $6$ unisolvent $(a,b)$ interpolation points for $d = 2,3,4,5,6,7,8$ (7 values of $d$, performed in \texttt{verify\_zero\_float.py}, Certificate~2) establishes~\eqref{eq:G22-exact} identically for \emph{every} integer $d \ge 2$ and all $a,b \in \mathbb{R}$, $p \in (0,1)$.
+
+Finally, expanding the right-hand side of~\eqref{eq:two-square-sos} matches~\eqref{eq:G12-exact}--\eqref{eq:G22-exact} term by term (machine-verified universally over $\mathbb{Z}$ after clearing denominators by $8d(d-1)^2$ in Lean~4.36.0 theorem \idname{bell\_two\_square\_master\_sos}). Setting both squared linear forms to zero yields~\eqref{eq:abc-opt}, where $(d-1)a^*(d) + d = \frac{2d^2}{3d-2} > 0$, giving $G_{1,2} > 0$ and exact ratio $-\frac{3(d-2)}{4d}$. Clearly $-\frac{3(d-2)}{4d} < -\frac{1}{2} \iff 3(d-2) > 2d \iff d \ge 7$.
 \end{proof}
 
 \begin{remark}[Non-Abelian Factors and Hermitian Ancilla Witness]\label{rem:nonabelian}
-Numerical exact Schur-complement minimization on the non-Abelian matrix factors $\Nalg = M_2(\mathbb{C})\otimes I_2 \subset M_4(\mathbb{C})$ (with $H=\mathrm{SWAP}$ or random $H$) and $\Nalg = M_3(\mathbb{C})\otimes I_2 \subset M_6(\mathbb{C})$ gives $\lim_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) = -\frac{3}{8}$ independently of $p \in \{0.1,0.3,0.5\}$, again matching $\frac{3}{2}$ times the unassisted slow-mode bound $-\frac{1}{4} = -\frac{1}{2}+\frac{1}{2^2}$. Even restricting the ancilla witness in $d=3$ ($H=J_3-I_3$, $\theta=0.05$) to \emph{Hermitian} operators $X = X^* \in M_3(\mathbb{C})\otimes M_3(\mathbb{C})$ strictly improves on $-\frac{1}{6}$, yielding $\kappa_{\BE}^{\sa,\cb} \le -0.1927 < -\frac{1}{6}$.
+Numerical exact Schur-complement optimization on the non-Abelian matrix factors $\Nalg = M_2(\mathbb{C})\otimes I_2 \subset M_4(\mathbb{C})$ (for both $H=\mathrm{SWAP}$ and random $H$) and $\Nalg = M_3(\mathbb{C})\otimes I_2 \subset M_6(\mathbb{C})$ gives $\limsup_{\theta\to 0^+} \kappa_{\BE}^{\cb}(\Lgen_{p,\theta}) \le -\frac{3}{8}$ independently of $p \in \{0.1,0.3,0.5\}$, again matching $\frac{3}{2}$ times the unassisted slow-mode bound $-\frac{1}{4} = -\frac{1}{2}+\frac{1}{2^2}$. Even restricting the ancilla witness in $d=3$ ($H=J_3-I_3$, $\theta=0.05$) to \emph{Hermitian} operators $X = X^* \in M_3(\mathbb{C})\otimes M_3(\mathbb{C})$ numerically yields $\kappa_{\BE}^{\sa,\cb} \le -0.1927 < -\frac{1}{6}$.
 \end{remark}
 
 \begin{table}[t]
 \centering
-\caption{Exact curvature laws across dimensions $d=2,\dots,8$ for Cartan pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$ (all certified in exact rational arithmetic in \texttt{verify\_zero\_float.py} and universally in Lean~4.36.0).}
+\caption{Exact curvature laws across dimensions $d=2,\dots,8$ for Cartan pinchings $\mathbb{C}^d \subset M_d(\mathbb{C})$. Exact matrix evaluations (including $6$-point polynomial verification of~\eqref{eq:G12-exact}--\eqref{eq:G22-exact}) are certified in \texttt{verify\_zero\_float.py} for $d=2,\dots,8$; the cleared-denominator algebraic and SOS identities are proved universally over $\mathbb{Z}$ in Lean~4.36.0.}
 \label{tab:dim-laws}
 \small
 \begin{tabular}{ccccccc}
@@ -387,8 +427,6 @@ $\infty$ & $+1/2$ & $+1/4$ & $-1/2$ & $-3/4$ & $-1/3$ & $0$ \\
 
 \section{Finite-Angle Cayley Witnesses and Negative Unassisted Carlen--Maas Curvature}\label{sec:cm-neg}
 
-The asymptotic jumps in Theorems~\ref{thm:minus-one} and~\ref{thm:three-halves} manifest concretely at finite angles with elementary rational matrices---and extend to \emph{unassisted} Carlen--Maas geodesic entropic Ricci curvature.
-
 Let $A \coloneqq \begin{psmallmatrix} 0 & 1 & 1 \\ -1 & 0 & 0 \\ -1 & 0 & 0 \end{psmallmatrix} \in \mathfrak{so}(3,\mathbb{Z})$. Since $A^3 = -2A$, the Cayley transform
 \begin{equation}\label{eq:cayley-U}
   U_t \;\coloneqq\; (I_3 - t A)(I_3 + t A)^{-1} \;=\; I_3 - \frac{2t}{1+2t^2} A + \frac{2t^2}{1+2t^2} A^2 \;\in\; SO(3,\mathbb{Q})
@@ -399,7 +437,7 @@ is an exact rational proper orthogonal matrix for every $t \in \mathbb{Q}$. Set 
 \]
 
 \begin{theorem}[Certified Finite-Angle Bakry--\'Emery and Unassisted Carlen--Maas Negativity]\label{thm:cm-neg}
-For the rational orthogonal mixture $\Lgen_t$ on $M_3(\mathbb{C})$:
+For the rational orthogonal mixture $\Lgen_t$ on $M_3(\mathbb{C})$ and the generating Cartan twists $\Lgen_{p,\theta}$ of Theorem~\ref{thm:minus-one}(iii):
 \begin{enumerate}[label=(\roman*),leftmargin=*]
   \item \textbf{Finite-Angle Bakry--\'Emery Witnesses:} At pure state $|v\rangle = \frac{1}{\sqrt{2}}(0,1,-1)^T$ and Hermitian observable $X_t$:
   \begin{align*}
@@ -421,12 +459,12 @@ For the rational orthogonal mixture $\Lgen_t$ on $M_3(\mathbb{C})$:
   \begin{equation}\label{eq:cm-neg-bound}
     \kappa_{\CM}(\Lgen_{1/20}) \;\le\; \frac{\mathcal{B}_\rho(\Psi,\Psi)}{\mathcal{A}_\rho(\Psi,\Psi)} \;\approx\; -0.040306 \;<\; -\frac{1}{25} \;<\; 0.
   \end{equation}
-  \item \textbf{One-Qubit Ancilla Collapse and Contrast with $\CMLSI$:} By the one-qubit ancilla collapse inequality $\kappa_{\CM}(\Lgen\otimes\id_{M_2}) \le \kappa_{\BE}^{\sa}(\Lgen)$~\cite{ErikssonAncilla2026} and Theorem~\ref{thm:minus-one}, $\lim_{\theta\to 0^+}\kappa_{\CM}(\Lgen_{p,\theta}\otimes\id_{M_2}) \le -\frac{d-2}{2d} < 0$ for every $d \ge 3$ and $p \in (0,1)$, even though $\Lgen_{p,\theta}$ is an ergodic finite-dimensional GNS-symmetric QMS with strictly positive spectral gap $\lambda_1(\Lgen_{p,\theta}) > 0$ and strictly positive complete modified log-Sobolev constant $\alpha_{\CMLSI}(\Lgen_{p,\theta}) > 0$~\cite{GaoJungeLaRacuente2020,BrannanGaoJunge2022}.
+  \item \textbf{Self-Contained One-Qubit Ancilla Collapse and Contrast with $\CMLSI$:} For every tracial GNS-symmetric generator $\Lgen$ on $M_d(\mathbb{C})$, $\kappa_{\CM}(\Lgen\otimes\id_{M_2}) \le \kappa_{\BE}^{\sa}(\Lgen)$. Consequently, for the star-graph Cartan twists $\Lgen_{p,\theta}$ of Theorem~\ref{thm:minus-one}(iii), $\limsup_{\theta\to 0^+}\kappa_{\CM}(\Lgen_{p,\theta}\otimes\id_{M_2}) \le -\frac{d-2}{2d} < 0$ for every $d \ge 3$ and $p \in (0,1)$, even though for sufficiently small $\theta > 0$ (and for $\Lgen_{1/20}$) these generating twists are ergodic finite-dimensional GNS-symmetric QMS with strictly positive spectral gap $\lambda_1 > 0$ and strictly positive $\alpha_{\CMLSI} > 0$~\cite{GaoJungeLaRacuente2020,BrannanGaoJunge2022}.
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Part~(i) is verified directly by exact rational matrix arithmetic in \texttt{verify\_zero\_float.py} (Certificate~3). For~(ii), write $\E_{\diag}(X) - X = -\frac{1}{2}\sum_{k=0}^2 [P_k,[P_k,X]]$ with real rank-1 projections $P_k = |k\rangle\langle k|$ (avoiding complex numbers entirely), so $\Lgen_{1/20}$ has the six real symmetric jump operators $\frac{1}{\sqrt{2}}P_k, \frac{1}{\sqrt{2}} U_{1/20} P_k U_{1/20}^T$. In the orthonormal eigenbasis $Q$ of $\rho$, differentiating $\mathcal{M}_\rho(Y) = \int_0^1 \rho^s Y \rho^{1-s}\,ds$ via the Daleckii--Krein formula gives
+Part~(i) is verified directly by exact rational matrix arithmetic in \texttt{verify\_zero\_float.py} (Certificate~3). For~(ii), write $\E_{\diag}(X) - X = -\frac{1}{2}\sum_{k=0}^2 [P_k,[P_k,X]]$ with real rank-$1$ projections $P_k = |k\rangle\langle k|$, so $\Lgen_{1/20}$ has the six real symmetric jump operators $\frac{1}{\sqrt{2}}P_k, \frac{1}{\sqrt{2}} U_{1/20} P_k U_{1/20}^T$. In the orthonormal eigenbasis $Q$ of $\rho$, differentiating $\mathcal{M}_\rho(Y) = \int_0^1 \rho^s Y \rho^{1-s}\,ds$ via the Daleckii--Krein formula gives
 \[
   \big(Q^T (D\mathcal{M})_\rho[H](Y) Q\big)_{ab} = \sum_{c=0}^2 \Big(\Lambda^{[1]}(\lambda_a,\lambda_c;\lambda_b)\,\tilde{H}_{ac}\tilde{Y}_{cb} + \Lambda^{[1]}(\lambda_c,\lambda_b;\lambda_a)\,\tilde{Y}_{ac}\tilde{H}_{cb}\Big),
 \]
@@ -435,10 +473,12 @@ where $\Lambda^{[1]}(x,y;z) = \frac{\Lambda(x,z)-\Lambda(y,z)}{x-y}$ for $x\neq 
   530{,}173{,}650\,Q(u) + 6{,}024{,}105{,}675\,(10000 - 23025 u)(23026 u - 10000) \\
   = 94{,}093{,}006{,}611{,}100{,}500\,u - 42{,}729{,}739{,}840{,}299{,}750,
 \end{multline*}
-whose right-hand side is strictly negative at $u_{\mathrm{hi}}$ (verified universally over $\mathbb{Z}$ in Lean~4.36.0 theorem \texttt{carlen\_maas\_\allowbreak unassisted\_\allowbreak strictly\_\allowbreak negative}).
+whose right-hand side is strictly negative at $u_{\mathrm{hi}}$ (verified universally over $\mathbb{Z}$ in Lean~4.36.0 theorem \idname{carlen\_maas\_\allowbreak unassisted\_\allowbreak strictly\_\allowbreak negative}).
+
+For~(iii), to verify $\kappa_{\CM}(\Lgen\otimes\id_{M_2}) \le \kappa_{\BE}^{\sa}(\Lgen)$ directly (cf.~\cite{ErikssonAncilla2026}), take any full-rank state $\sigma > 0$ on $M_d(\mathbb{C})$ and any Hermitian $X = X^* \in M_d(\mathbb{C})$ with $\Tr(\sigma\,\G_1^{\Lgen}(X)) > 0$. On $M_d(\mathbb{C})\otimes M_2(\mathbb{C})$, set $\rho_\epsilon \coloneqq \frac{1}{1+\epsilon}\sigma\otimes|0\rangle\langle 0| + \frac{\epsilon}{1+\epsilon}\sigma\otimes|1\rangle\langle 1|$ ($\epsilon > 0$) and $\Psi \coloneqq X \otimes \sigma_x$. For every jump operator $V_j \otimes I_2$, $[V_j\otimes I_2, \Psi] = [V_j, X]\otimes\sigma_x$ is purely off-diagonal across $|0\rangle\langle 1|$ and $|1\rangle\langle 0|$. Since $\Lambda\!\big(\frac{\lambda_a}{1+\epsilon}, \frac{\epsilon\lambda_b}{1+\epsilon}\big) = \frac{\lambda_a}{\ln(1/\epsilon)} + O\!\big((\ln\frac{1}{\epsilon})^{-2}\big)$ as $\epsilon\to 0^+$, the logarithmic mean $\mathcal{M}_{\rho_\epsilon}$ acts on $[V_j,X]\otimes|0\rangle\langle 1|$ asymptotically as $\frac{1}{\ln(1/\epsilon)}\,\sigma\,[V_j,X]\otimes|0\rangle\langle 1|$ (and on $|1\rangle\langle 0|$ as $\frac{1}{\ln(1/\epsilon)}\,[V_j,X]\sigma\otimes|1\rangle\langle 0|$). Taking the trace against $\Psi$ gives $\lim_{\epsilon\to 0^+}\ln(1/\epsilon)\,\mathcal{A}_{\rho_\epsilon}(\Psi,\Psi) = 2\,\Tr(\sigma\,\G_1^{\Lgen}(X))$ and, by the same asymptotic expansion applied to $\Lgen(\mathcal{K}_{\rho_\epsilon}\Psi)$ and $(D\mathcal{K})_{\rho_\epsilon}[\Lgen\rho_\epsilon](\Psi)$ (where $\partial_1\Lambda(\lambda_a,\epsilon\lambda_b) \sim \frac{1}{\ln(1/\epsilon)}$ while $\partial_2\Lambda(\lambda_a,\epsilon\lambda_b) = O(\epsilon^{-1}(\ln\frac{1}{\epsilon})^{-2})$ multiplies $\epsilon\Lgen\sigma$ to give $O((\ln\frac{1}{\epsilon})^{-2})$), $\lim_{\epsilon\to 0^+}\ln(1/\epsilon)\,\mathcal{B}_{\rho_\epsilon}(\Psi,\Psi) = 2\,\Tr(\sigma\,\G_2^{\Lgen}(X))$. Taking the infimum over $\sigma$ and $X$ yields $\kappa_{\CM}(\Lgen\otimes\id_{M_2}) \le \kappa_{\BE}^{\sa}(\Lgen)$. Finally, for $H_{\mathrm{star}}$ (connected star graph) at small $\theta > 0$ (and for $U_{1/20}$), the algebra generated by $\E_{\diag}$ and $\E_\theta$ has trivial commutant $\mathbb{C}I_d$, so $\Lgen_{p,\theta}$ is ergodic with $\lambda_1 > 0$ and $\alpha_{\CMLSI} > 0$~\cite{GaoJungeLaRacuente2020,BrannanGaoJunge2022}.
 \end{proof}
 
-\section{Non-Abelian Gauge Subgroups and Synergy with $4$D $D_4$ Yang--Mills Blocking}\label{sec:gauge}
+\section{Non-Abelian Gauge Subgroups and Synergy with \texorpdfstring{$4$D $D_4$}{4D D4} Yang--Mills Blocking}\label{sec:gauge}
 
 \begin{figure}[t]
 \centering
@@ -447,27 +487,27 @@ whose right-hand side is strictly negative at $u_{\mathrm{hi}}$ (verified univer
 \label{fig:popa}
 \end{figure}
 
-Finite-group gauge averaging provides an immediate arena where Theorems~\ref{thm:popa}--\ref{thm:three-halves} distinguish commuting and frustrated subgroup projections (Figure~\ref{fig:popa}):
+Finite-group gauge averaging illustrates Theorems~\ref{thm:popa}--\ref{thm:three-halves} and Proposition~\ref{prop:reflection-sos} directly (Figure~\ref{fig:popa}):
 \begin{itemize}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Normal-Subgroup Popa Square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$:} In the $3$D irreducible representation of the tetrahedral rotation group $A_4$ (the $\mathrm{SO}(3)$ quotient of the binary tetrahedral subgroup $2T \subset \mathrm{SU}(2)$), the Klein four-group $V_4$ is normal and $V_4 \cap C_3 = \{e\}$. The commutant expectations $\E_{V_4'}$ (diagonal matrices) and $\E_{C_3'}$ (circulant matrices) satisfy $\E_{V_4'}\E_{C_3'} = \E_{C_3'}\E_{V_4'} = \tau(\cdot)I_3$. By Theorem~\ref{thm:popa}, $\Lgen_{1/2} = \frac{1}{2}(\E_{V_4'}+\E_{C_3'})-\id$ preserves strict positivity with exact curvature $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) = \frac{5}{12}$.
-  \item \textbf{Frustrated Non-Commuting Subgroups in $A_4$ and $S_3$:} Pairing two non-commuting order-$3$ axes $C_3^a, C_3^b \le A_4$ drops complete curvature from $\frac{5}{12} \approx 0.4167$ to $\kappa_{\BE}^{\cb} \approx 0.1096$ ($\lambda_1 = \frac{1}{3}$). In the left-regular representation of $S_3$ ($d=6$), pairing two non-commuting order-$2$ reflection subgroups $H_1 = \{e,(12)\}$, $H_2 = \{e,(23)\}$ drives Bakry--\'Emery curvature all the way to $\kappa_{\BE}^{\sa} = \kappa_{\BE}^{(1)} = 0$ despite a healthy spectral gap $\lambda_1 = \frac{1}{4}$.
-  \item \textbf{Structural Implication for $4$D $D_4$ Lattice Yang--Mills RG:} Recent reflection-positive renormalization-group blocking constructions on the $4$D $D_4$ lattice---specifically the anisotropic Osterwalder--Schrader blocking kernel $Q_{\mathrm{OS}}(\kappa_t,\kappa_s)$ on $D_4 \to 2D_4^* \to 2D_4$~\cite{ErikssonYM210} and $W(F_4)$ optical super-decoupling~\cite{ErikssonYM212}---enforce exact orthogonality and Schur-lemma decoupling between blocked and fluctuation sectors. Theorem~\ref{thm:popa} explains at the operator-algebraic level why commuting-square (normal/orthogonal) blocking hierarchies preserve strictly positive complete curvature without negative interference ($\Ccal_{12} \ge 0$), whereas non-commuting overlapping gauge-fixing projections in non-Abelian $2T$/$\mathrm{SU}(2)$ sectors can generate $O(1)$ negative Bakry--\'Emery and Carlen--Maas curvature interference even while maintaining a positive spectral gap and $\CMLSI$.
+  \item \textbf{Normal-Subgroup Popa Square $A_4 = V_4 \rtimes C_3 \cong 2T/\{\pm 1\}$:} In the $3$D irreducible representation of the tetrahedral rotation group $A_4$ (the $\mathrm{SO}(3)$ quotient of the binary tetrahedral subgroup $2T \subset \mathrm{SU}(2)$), $V_4$ is normal and $V_4 \cap C_3 = \{e\}$. The commutant expectations $\E_{V_4'}$ (diagonal matrices) and $\E_{C_3'}$ (circulant matrices) satisfy $\E_{V_4'}\E_{C_3'} = \E_{C_3'}\E_{V_4'} = \tau(\cdot)I_3$. By Theorem~\ref{thm:popa}, $\Lgen_{1/2} = \frac{1}{2}(\E_{V_4'}+\E_{C_3'})-\id$ preserves strict positivity with exact curvature $\kappa_{\BE}^{\cb}(\Lgen_{1/2}) = \frac{5}{12}$.
+  \item \textbf{Exact Zero-Curvature Saturation in $S_3$ Reflections and Frustrated $A_4$ Axes:} In the left-regular representation of $S_3$ ($d=6$), pairing the two non-commuting order-$2$ reflection subgroups $H_1 = \{e,(01)\}$ and $H_2 = \{e,(12)\}$ falls under Proposition~\ref{prop:reflection-sos}, guaranteeing $\kappa_{\BE}^{\cb} \ge 0$ globally. Moreover, the explicit Hermitian diagonal witness $X = \diag(0,1,-1,2,-2,0)$ at $|e\rangle$ satisfies $\langle e|\G_1(X)|e\rangle = \frac{1}{4} > 0$ and $\langle e|\G_2(X)|e\rangle = 0$ (certified in \texttt{verify\_zero\_float.py}, Certificate~6), proving $\kappa_{\BE}^{\sa} = \kappa_{\BE}^{\cb} = 0$ exactly despite spectral gap $\lambda_1 = \frac{1}{4}$. Pairing two non-commuting order-$3$ axes $C_3^a, C_3^b \le A_4$ drops curvature from $\frac{5}{12}$ to $\kappa_{\BE}^{\cb} \approx 0.1096$ (exact $\lambda_1 = \frac{1}{3}$).
+  \item \textbf{Structural Implication for $4$D $D_4$ Lattice Yang--Mills RG:} Recent reflection-positive renormalization-group blocking constructions on the $4$D $D_4$ lattice---specifically the anisotropic Osterwalder--Schrader blocking kernel $Q_{\mathrm{OS}}(\kappa_t,\kappa_s)$ on $D_4 \to 2D_4^* \to 2D_4$~\cite{ErikssonYM210} and $W(F_4)$ optical super-decoupling~\cite{ErikssonYM212}---enforce exact orthogonality and Schur-lemma decoupling between blocked and fluctuation sectors. Theorem~\ref{thm:popa} explains at the operator-algebraic level why commuting-square (normal/orthogonal) blocking hierarchies preserve strictly positive complete curvature without negative interference ($\Ccal_{12} \ge 0$), whereas non-commuting overlapping projections with $R_{\max} > 1$ in non-Abelian $2T$/$\mathrm{SU}(2)$ gauge sectors can generate $O(1)$ negative Bakry--\'Emery and Carlen--Maas curvature interference even while maintaining a positive spectral gap and $\CMLSI$.
 \end{itemize}
 
-\section{Formal Verification, Scope, and Open Problems}\label{sec:verify}
+\section{Formal Verification Scope and Open Problems}\label{sec:verify}
 
-All core algebraic theorems are formally verified in two independent, reproducible layers hosted in the companion MIT repository:
+All algebraic identities, SOS certificates, and finite-dimensional rational matrix witnesses are independently verified in two reproducible layers hosted in the companion MIT repository:
 \begin{enumerate}[leftmargin=*,itemsep=2pt]
-  \item \textbf{Standalone Lean~4.36.0 (\idname{lean/CondExpCurvatureJump.lean}):} Strictly \idname{Init}-only (zero Mathlib imports), compiling under \idname{lean -DwarningAsError=true} with \idname{0 sorry} and \idname{0 warnings}. It proves universally over $\mathbb{Z}$ the variance-splitting and $-1$-shift identities (\idname{variance\_\allowbreak splitting\_\allowbreak int}, \idname{universal\_\allowbreak minus\_\allowbreak one\_\allowbreak shift\_\allowbreak int}, \idname{fast\_\allowbreak mode\_\allowbreak monotonicity}), the Cartan dichotomy (\idname{cartan\_\allowbreak dimensional\_\allowbreak dichotomy}, \idname{unassisted\_\allowbreak strictly\_\allowbreak decreasing}), the two-square Bell SOS and $\frac{3}{2}$-amplification laws (\idname{bell\_\allowbreak two\_\allowbreak square\_\allowbreak master\_\allowbreak sos}, \idname{bell\_\allowbreak sos\_\allowbreak nonneg}, \idname{bell\_\allowbreak exact\_\allowbreak attainment\_\allowbreak all\_d}, \idname{bell\_\allowbreak three\_\allowbreak halves\_\allowbreak amplification}, \idname{bell\_\allowbreak minus\_\allowbreak half\_\allowbreak crossing}), Popa protection (\idname{popa\_\allowbreak protection\_\allowbreak lower\_\allowbreak bound}), the qubit discriminant bound (\idname{qubit\_\allowbreak discriminant\_\allowbreak nonneg}), and the finite-angle and Carlen--Maas negative certificates (\idname{finite\_\allowbreak theta\_\allowbreak cayley\_\allowbreak be\_\allowbreak negative}, \idname{carlen\_\allowbreak maas\_\allowbreak unassisted\_\allowbreak strictly\_\allowbreak negative}).
-  \item \textbf{AST-Audited Zero-Float Python Certifier (\idname{verify/verify\_zero\_float.py}):} Enforces a self-AST ban on \idname{float}, \idname{complex}, \idname{math}, \idname{numpy}, and \idname{scipy}, certifying all five theorems in pure \idname{int}/\idname{Fraction} arithmetic (\idname{ZERO\_FLOAT\_AST\_CLEAN}, deterministic certificate SHA-256 \idname{1669b924\allowbreak 2a1e0e28\allowbreak 6e34a626\allowbreak cac173d4\allowbreak 1dae5f15\allowbreak a65308ef\allowbreak 8ce94552\allowbreak f8612792}).
+  \item \textbf{Standalone Lean~4.36.0 (\idname{lean/CondExpCurvatureJump.lean}):} Strictly \idname{Init}-only (zero Mathlib imports), compiling under \idname{lean -DwarningAsError=true} with \idname{0 sorry} and \idname{0 warnings}. Rather than formalizing noncommutative von Neumann algebras or Daleckii--Krein operator calculus inside Lean, this module proves universally over $\mathbb{Z}$ the exact cleared-denominator algebraic, SOS, discriminant, and interval inequalities underlying our theorems: \idname{variance\_\allowbreak splitting\_\allowbreak int}, \idname{universal\_\allowbreak minus\_\allowbreak one\_\allowbreak shift\_\allowbreak int}, \idname{fast\_\allowbreak mode\_\allowbreak monotonicity}, \idname{cartan\_\allowbreak dimensional\_\allowbreak dichotomy}, \idname{unassisted\_\allowbreak strictly\_\allowbreak decreasing}, \idname{bell\_\allowbreak two\_\allowbreak square\_\allowbreak master\_\allowbreak sos}, \idname{bell\_\allowbreak sos\_\allowbreak nonneg}, \idname{bell\_\allowbreak exact\_\allowbreak attainment\_\allowbreak all\_d}, \idname{bell\_\allowbreak three\_\allowbreak halves\_\allowbreak amplification}, \idname{bell\_\allowbreak minus\_\allowbreak half\_\allowbreak crossing}, \idname{popa\_\allowbreak protection\_\allowbreak lower\_\allowbreak bound}, \idname{qubit\_\allowbreak discriminant\_\allowbreak nonneg}, \idname{reflection\_\allowbreak pair\_\allowbreak three\_\allowbreak square\_\allowbreak sos}, \idname{finite\_\allowbreak theta\_\allowbreak cayley\_\allowbreak be\_\allowbreak negative}, and \idname{carlen\_\allowbreak maas\_\allowbreak unassisted\_\allowbreak strictly\_\allowbreak negative}.
+  \item \textbf{AST-Audited Zero-Float Python Certifier (\idname{verify/verify\_zero\_float.py}):} Enforces a self-AST ban on \idname{float}, \idname{complex}, \idname{math}, \idname{numpy}, and \idname{scipy} (\idname{ZERO\_FLOAT\_AST\_CLEAN}, deterministic certificate SHA-256 \idname{483f59ce\allowbreak f152ab66\allowbreak 0f72d676\allowbreak edf4814b\allowbreak 41910114\allowbreak d0a911a3\allowbreak a753b019\allowbreak 8ed22f42}). Across six exact matrix certificates (\idname{cert\_1}--\idname{cert\_6}), it certifies: (1) unassisted star-graph jumps $-\frac{d-2}{2d}$ ($d=2,\dots,8$, three weights $p$); (2) full $6$-point unisolvent polynomial verification of~\eqref{eq:G12-exact}--\eqref{eq:G22-exact} plus off-optimal $c$ and optimal attainment $-\frac{3(d-2)}{4d}$ ($d=2,\dots,8$, three weights $p$); (3) finite-angle Cayley Bakry--\'Emery ratios $-\frac{12865}{80802}$ ($t=\frac{1}{20}$) and $-\frac{715}{5202}$ ($t=\frac{1}{10}$); (4) exact rational Daleckii--Krein polynomials~\eqref{eq:cm-A-exact}--\eqref{eq:cm-B-exact}, $\mathrm{artanh}$ bracket on $\ln 10$, and $\kappa_{\CM}(\Lgen_{1/20}) < -\frac{1}{25}$; (5) Popa commuting squares and exact $\Ccal_{12}$ identities for $A_4 = V_4\rtimes C_3$ ($\frac{5}{12}$), $M_2\otimes I_2 + I_2\otimes M_2$ (exact Bell saturation $\frac{3}{8}$), and Walsh--Hadamard $d=4$ ($\frac{3}{8}$); and (6) the three-square reflection SOS~\eqref{eq:refl-sos} on $M_2\oplus\mathbb{C}$ and $S_3$ (with exact $\lambda_1 = \frac{1}{4}$ and exact zero-curvature witness), $A_4: C_3^a+C_3^b$ exact $\lambda_1=\frac{1}{3}$, and the $d=2$ rational Pythagorean Popa square identity ($\frac{9}{25}, \frac{16}{25}$).
 \end{enumerate}
 
-\paragraph{Scope and Open Problems.}
-Theorem~\ref{thm:popa} holds in full generality for arbitrary tracial von Neumann algebras, and Theorems~\ref{thm:minus-one} and~\ref{thm:three-halves} establish exact closed-form upper bounds for all $d \ge 2$ and $p \in (0,1)$. Three sharp questions remain open:
+\paragraph{Open Problems.}
+Theorem~\ref{thm:popa} and Proposition~\ref{prop:reflection-sos} hold in full generality for arbitrary tracial von Neumann algebras, while Theorems~\ref{thm:minus-one}, \ref{thm:three-halves}, and~\ref{thm:cm-neg} establish sharp upper bounds via explicit witnesses. Three questions remain open:
 \begin{enumerate}[label=(\arabic*),leftmargin=*,itemsep=1pt]
   \item \emph{Universal Floor Conjecture:} Does every convex combination $\sum_{r=1}^K p_r(\E_r-\id)$ of tracial conditional expectations satisfy $\kappa_{\BE}^{\sa} > -\frac{1}{2}$ and $\kappa_{\BE}^{\cb} > -\frac{3}{4}$ across all finite-dimensional $C^*$-algebras?
-  \item \emph{Exact Small-Angle Limit of Unassisted $\kappa_{\CM}$:} Theorem~\ref{thm:cm-neg} proves $\kappa_{\CM}(\Lgen_{1/20}) < -\frac{1}{25}$ in $d=3$; determining the exact infimum $\lim_{\theta\to 0^+}\kappa_{\CM}(\Lgen_{p,\theta})$ over all full-rank states $\rho$ remains open.
-  \item \emph{General Subalgebra $\frac{3}{2}$-Amplification:} Does the exact $\frac{3}{2}$ ancilla-amplification ratio observed for Cartan pinchings and for $M_n\otimes I_2$ ($-\frac{1}{4}\to -\frac{3}{8}$) extend universally to arbitrary finite-dimensional inclusions $\Nalg \subset \Malg$?
+  \item \emph{Exact Small-Angle Limit of Unassisted $\kappa_{\CM}$:} Theorem~\ref{thm:cm-neg} proves $\kappa_{\CM}(\Lgen_{1/20}) < -\frac{1}{25}$ in $d=3$; determining the exact infimum $\liminf_{\theta\to 0^+}\kappa_{\CM}(\Lgen_{p,\theta})$ over all full-rank states $\rho$ remains open.
+  \item \emph{General Subalgebra $\frac{3}{2}$-Amplification:} Does the exact $\frac{3}{2}$ ancilla-amplification ratio proved for Cartan pinchings and numerically observed for $M_n\otimes I_2$ ($-\frac{1}{4}\to -\frac{3}{8}$) extend universally to arbitrary inclusions $\Nalg \subset \Malg$ with $R_{\max} > 1$?
 \end{enumerate}
 
 \begin{thebibliography}{12}
