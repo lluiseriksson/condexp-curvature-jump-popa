@@ -1,0 +1,260 @@
+{
+  "ast_audit": {
+    "file_sha256": "ce341b23315e1add8219dc9607d3a68b567407acc1ab38e27bfd922b4673bc33",
+    "status": "ZERO_FLOAT_AST_CLEAN",
+    "violations": 0
+  },
+  "cert_1_unassisted_minus_one_jump": {
+    "dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "records": [
+      {
+        "d": 2,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "1/4",
+        "jump_limit": "0",
+        "p": "1/2",
+        "single_kappa": "1"
+      },
+      {
+        "d": 3,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "3/8",
+        "jump_limit": "-1/6",
+        "p": "1/2",
+        "single_kappa": "5/6"
+      },
+      {
+        "d": 4,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "1/2",
+        "jump_limit": "-1/4",
+        "p": "1/2",
+        "single_kappa": "3/4"
+      },
+      {
+        "d": 5,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "5/8",
+        "jump_limit": "-3/10",
+        "p": "1/2",
+        "single_kappa": "7/10"
+      },
+      {
+        "d": 6,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "3/4",
+        "jump_limit": "-1/3",
+        "p": "1/2",
+        "single_kappa": "2/3"
+      },
+      {
+        "d": 7,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "7/8",
+        "jump_limit": "-5/14",
+        "p": "1/2",
+        "single_kappa": "9/14"
+      },
+      {
+        "d": 8,
+        "exact_shift": "-1",
+        "g1_coeff_th2": "1",
+        "jump_limit": "-3/8",
+        "p": "1/2",
+        "single_kappa": "5/8"
+      }
+    ],
+    "status": "CERTIFIED",
+    "weights_checked": [
+      "1/10",
+      "1/2",
+      "4/5"
+    ]
+  },
+  "cert_2_ancilla_three_halves_law": {
+    "dimensions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "records": [
+      {
+        "a_star": "0",
+        "b_star": "1",
+        "bell_ratio": "0",
+        "breaks_minus_half": false,
+        "c_star_at_half": "1",
+        "d": 2,
+        "g1_2_at_half": "1"
+      },
+      {
+        "a_star": "-3/14",
+        "b_star": "3/7",
+        "bell_ratio": "-1/4",
+        "breaks_minus_half": false,
+        "c_star_at_half": "9/14",
+        "d": 3,
+        "g1_2_at_half": "243/196"
+      },
+      {
+        "a_star": "-4/15",
+        "b_star": "4/15",
+        "bell_ratio": "-3/8",
+        "breaks_minus_half": false,
+        "c_star_at_half": "8/15",
+        "d": 4,
+        "g1_2_at_half": "128/75"
+      },
+      {
+        "a_star": "-15/52",
+        "b_star": "5/26",
+        "bell_ratio": "-9/20",
+        "breaks_minus_half": false,
+        "c_star_at_half": "25/52",
+        "d": 5,
+        "g1_2_at_half": "3125/1352"
+      },
+      {
+        "a_star": "-3/10",
+        "b_star": "3/20",
+        "bell_ratio": "-1/2",
+        "breaks_minus_half": false,
+        "c_star_at_half": "9/20",
+        "d": 6,
+        "g1_2_at_half": "243/80"
+      },
+      {
+        "a_star": "-35/114",
+        "b_star": "7/57",
+        "bell_ratio": "-15/28",
+        "breaks_minus_half": true,
+        "c_star_at_half": "49/114",
+        "d": 7,
+        "g1_2_at_half": "16807/4332"
+      },
+      {
+        "a_star": "-24/77",
+        "b_star": "8/77",
+        "bell_ratio": "-9/16",
+        "breaks_minus_half": true,
+        "c_star_at_half": "32/77",
+        "d": 8,
+        "g1_2_at_half": "4096/847"
+      }
+    ],
+    "status": "CERTIFIED",
+    "weights_checked": [
+      "1/5",
+      "1/2",
+      "3/4"
+    ]
+  },
+  "cert_3_finite_theta_cayley_be": {
+    "records": [
+      {
+        "U_matrix": [
+          [
+            "199/201",
+            "-20/201",
+            "-20/201"
+          ],
+          [
+            "20/201",
+            "200/201",
+            "-1/201"
+          ],
+          [
+            "20/201",
+            "-1/201",
+            "200/201"
+          ]
+        ],
+        "g1_exact": "3/800",
+        "g2_exact": "-2573/4309440",
+        "ratio_exact": "-12865/80802",
+        "strictly_negative": true,
+        "t": "1/20"
+      },
+      {
+        "U_matrix": [
+          [
+            "49/51",
+            "-10/51",
+            "-10/51"
+          ],
+          [
+            "10/51",
+            "50/51",
+            "-1/51"
+          ],
+          [
+            "10/51",
+            "-1/51",
+            "50/51"
+          ]
+        ],
+        "g1_exact": "3/200",
+        "g2_exact": "-143/69360",
+        "ratio_exact": "-715/5202",
+        "strictly_negative": true,
+        "t": "1/10"
+      }
+    ],
+    "status": "CERTIFIED"
+  },
+  "cert_4_unassisted_carlen_maas_negative": {
+    "A_interval": [
+      "26919021143437005301532809/10153370964014651966940523200",
+      "672975528585917813812681/253834274100331169290444800"
+    ],
+    "A_poly_in_inv_ln10": [
+      "1/4800",
+      "9/1600",
+      "0"
+    ],
+    "B_interval": [
+      "-154541046317787556146627796325940529051128486517531/1446172619802003925437635646481938002372586559556812800",
+      "-247265674108502935946226274510372582077683687672978341/2313876191683846747401070712739688247589427642173174796800"
+    ],
+    "B_poly_in_inv_ln10": [
+      "1817/7718400",
+      "-39997/28729600",
+      "399609/287296000"
+    ],
+    "cm_ricci_ratio_interval": [
+      "-326898452589889087416935933669405770494198978374888689293506385493035648379/8110323193647881092585370118500188351127189974846674642001426099265741389824",
+      "-1634492262949502452642578413978943922699201440167341727316579786293002308752/40551615968250188894998168793477788264800227055695050184266914069706074620787"
+    ],
+    "eigenvalue_ratio": 10,
+    "ln10_bracket": [
+      "52882140437568993602176/22966421783272178526315",
+      "2115285617503052493112609/918656871330887141052600"
+    ],
+    "status": "CERTIFIED",
+    "strictly_below_minus_1_over_25": true,
+    "t": "1/20"
+  },
+  "cert_5_popa_commuting_squares": {
+    "A4_V4_C3_popa_square": true,
+    "A4_exact_saturation_ratio": "5/12",
+    "M2xI2_I2xM2_popa_square": true,
+    "WalshHadamard_d4_MUB_popa_square": true,
+    "WalshHadamard_d4_exact_saturation_ratio": "3/8",
+    "status": "CERTIFIED"
+  },
+  "cycle": "Cycle 10",
+  "master_sha256": "1669b9242a1e0e286e34a626cac173d41dae5f15a65308ef8ce94552f8612792",
+  "title": "Universal Negative Curvature Jumps, Popa Commuting-Square Protection, and Exact 3/2-Ancilla Amplification for Sums of Quantum Conditional Expectations"
+}

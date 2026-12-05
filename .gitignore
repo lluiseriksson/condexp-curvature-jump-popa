@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+paper/paper.log
+paper/paper.pdf
+paper/*.aux
+paper/*.out
